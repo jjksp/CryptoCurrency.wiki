@@ -1,10 +1,12 @@
 
 ## 탈중앙화 거래망 / P2P 직거래 시스템
 - 각종 규제와 집중식 거래소의 기존 문제를 탈피하기 위한 노력
+- 기존 거래소의 문제점들
+https://steemit.com/kr/@comsamo/3mf89r
 
 ## 링크
 
-### 로컬비트코인즈 https://localbitcoins.com
+### 로컬비트코인즈 https://localbitcoins.com/
 - 로컬비트코인즈에는 에스크로(상호거래시 최소안전장치 : 어느 한 쪽이 거래실행 불성실시에 중간자가 롤백 가능) 기능이 있습니다. 혹시 이용하실 분은 초기에 소량으로 체크해 보시고(안전, 또 안전 확인차), 가능하면 신용가능한 상대방을 선택하는 것이 중요.
 - 로컬비트코인즈에서 한화 직거래인 링크 : 페이팔 등의 결제수단도 있는 것도 확인.
 https://localbitcoins.com/sell-bitcoins-online/krw/
@@ -12,6 +14,58 @@ https://localbitcoins.com/sell-bitcoins-online/krw/
 http://bitcoinuserx.tistory.com/59
 - 로컬비트코인에서 비트코인 매매하기.
 http://www.cryptocoin.kr/entry/%EB%A1%9C%EC%BB%AC%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%EC%97%90%EC%84%9C-%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8-%EA%B5%AC%EC%9E%85%ED%95%98%EA%B8%B0-LocalBitcoinscom
+
+### https://www.altcoin.io/
+- 다양한 알트코인까지도 취급
+- 아토믹 스왑과 탈중앙화된 거래소 [커피 트윗]
+http://mycoffeetweets.tistory.com/571
+
+### 카이버 네트워크 Kyber Network
+- 로이 루 카이버 CEO “거래소없는 암호화폐 거래서비스 4월 문연다”
+http://decenter.sedaily.com/NewsView/1RUKCNN9NS
+- 카이버 네트워크와 Enigma의 전략적 파트너십 발표
+https://blog.kyber.network/%EC%B9%B4%EC%9D%B4%EB%B2%84-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC%EC%99%80-enigma%EC%9D%98-%EC%A0%84%EB%9E%B5%EC%A0%81-%ED%8C%8C%ED%8A%B8%EB%84%88%EC%8B%AD-%EB%B0%9C%ED%91%9C-8d8a157768f3
+
+### 0x Portal
+-  직접 1:1로 이더리움 토큰들을 거래 할 수 있는 툴 공개.
+https://steemkr.com/kr-0xproject/@kr-0xproject/0x-project-and-and
+- 0X (ZRX) 코인! 탈중앙화 거래소의 표본
+http://dawnlight89.tistory.com/55
+
+### 루프링 Loopling
+- 탈중앙화 거래소 관련 루프링(Loopring)코인에 관한 글
+https://blog.naver.com/jruits/221093456727
+
+### 이더델타 EtherDelta
+- https://www.blockchainhub.kr/bbs/board.php?bo_table=ico&wr_id=373
+
+### 비트스퀘어
+- https://themerkle.com/top-4-peer-to-peer-bitcoin-trading-platforms/
+
+### 코인탈 https://www.cointal.com/
+- 에스크로 (제 3자가 보유하고 있고 거래에 관련된 두 당사자에게 필요한 자금의 지불을 규제하는 재정 약정) + 피드백 시스템 (평가를 위해).
+- 모든 cryptocurrencies에 대한 입금 또는 인출 한도가 없습니다.
+- BitGo Instant가 제공하는 다중 보안 Wallet (온 - 체인, 참가자 사이의 확인 및 인스턴트 트랜잭션을 허용).
+- 다양한 지원 플랫폼 (라이브 채팅, 전화 번호, 지원 티켓).
+- 제휴 프로그램 (사용자는 추천에 의해 만들어진 각 거래마다 백분율을 얻습니다.)
+- 2단계 인증 시스템을 필수로 만드는 해킹 방지 플랫폼 (DDoS, 피싱, 해킹 및 사기 방지 등)
+- 모바일 전용앱 
+- 페이팔로 상당수 거래
+
+### https://cancoin.co/
+- P2P형 거래소
+
+### Olympus 올림푸스
+- 탈중앙화 거래소 및 암호화폐 금융상품 플랫폼 올림푸스
+https://steemit.com/olympuslabs/@jyp0184/olympus
+
+### 기타
+- P2P 직거래 관련 4개 서비스 소개글
+https://themerkle.com/top-4-peer-to-peer-bitcoin-trading-platforms/
+- 탈중앙화 거래소 시대로 ...
+https://steemit.com/coinkorea/@wishman/3wwpn9
+- 스텔라, 분권형 거래시스템 오픈 등 2018 로드맵 발표
+http://decenter.sedaily.com/NewsView/1RUKV8DOUN/GZ03
 
 ## 코인 직거래 리스크 종류
 - 거래 불이행 가능성 ==> 에스크로 서비스 이용으로 해소.
