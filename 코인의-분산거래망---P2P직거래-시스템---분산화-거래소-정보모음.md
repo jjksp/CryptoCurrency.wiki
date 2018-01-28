@@ -1,5 +1,5 @@
 
-## 탈중앙화 거래망 / P2P 직거래 시스템
+## 코인의 분산거래망 / P2P직거래 시스템 / 분산화 거래소 (혹은 탈중앙화 거래소)
 - 각종 규제와 집중식 거래소의 기존 문제를 탈피하기 위한 노력
 - 기존 거래소의 문제점들
 https://steemit.com/kr/@comsamo/3mf89r
@@ -37,9 +37,10 @@ http://dawnlight89.tistory.com/55
 https://blog.naver.com/jruits/221093456727
 
 ### 이더델타 EtherDelta
-- 이더델타에 대해서 (이더델타의 사용법까지 있음)
+- 이더델타 한글 정보 (한글 백서 PDF도 있음)
+https://www.blockchainhub.kr/bbs/board.php?bo_table=ico&wr_id=373
+- 이더델타를 알아보자 (이더델타의 사용법까지 있음)
 https://steemit.com/kr/@twinbraid/5rmbke
-- https://www.blockchainhub.kr/bbs/board.php?bo_table=ico&wr_id=373
 
 ### 비트스퀘어
 - https://themerkle.com/top-4-peer-to-peer-bitcoin-trading-platforms/
