@@ -37,6 +37,8 @@ http://dawnlight89.tistory.com/55
 https://blog.naver.com/jruits/221093456727
 
 ### 이더델타 EtherDelta
+- 이더델타에 대해서 (이더델타의 사용법까지 있음)
+https://steemit.com/kr/@twinbraid/5rmbke
 - https://www.blockchainhub.kr/bbs/board.php?bo_table=ico&wr_id=373
 
 ### 비트스퀘어
