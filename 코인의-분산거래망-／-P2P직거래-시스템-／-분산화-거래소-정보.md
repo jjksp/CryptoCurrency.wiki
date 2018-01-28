@@ -63,8 +63,10 @@ https://steemit.com/kr/@twinbraid/5rmbke
 https://steemit.com/olympuslabs/@jyp0184/olympus
 
 ### 기타
-- P2P 직거래 관련 4개 서비스 소개글
+- P2P 직거래 관련 4개 서비스 소개글 (영문)
 https://themerkle.com/top-4-peer-to-peer-bitcoin-trading-platforms/
+- 올해 가상화폐 거래소 트렌드 '분산화' (2018년도 1월 기사)
+http://www.fntimes.com/html/view.php?ud=201801072323508522dd55077bc2_18
 - 탈중앙화 거래소 시대로 ...
 https://steemit.com/coinkorea/@wishman/3wwpn9
 - 스텔라, 분권형 거래시스템 오픈 등 2018 로드맵 발표
