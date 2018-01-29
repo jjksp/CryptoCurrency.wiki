@@ -25,6 +25,8 @@ http://www.cryptocoin.kr/entry/%EB%A1%9C%EC%BB%AC%EB%B9%84%ED%8A%B8%EC%BD%94%EC%
 - 다양한 알트코인까지도 취급
 - 아토믹 스왑과 탈중앙화된 거래소 [커피 트윗]
 http://mycoffeetweets.tistory.com/571
+- 아토믹 스왑 지갑 관련 (기계 번역)
+http://translate.google.com/translate?hl=ko&sl=auto&tl=ko&u=https://news.bitcoin.com/altcoin-io-exchange-first-to-launch-gui-atomic-swap-alpha-wallet/
 
 ### 카이버 네트워크 Kyber Network
 - 로이 루 카이버 CEO “거래소없는 암호화폐 거래서비스 4월 문연다”
