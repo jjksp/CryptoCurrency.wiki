@@ -71,6 +71,8 @@ https://d1zzssn32v8b7a.cloudfront.net/media/ko/spectre_whitepaper.pdf
 ### https://cancoin.co/
 - P2P형 거래소
 
+### https://blocknet.co
+
 ### Olympus 올림푸스
 - 탈중앙화 거래소 및 암호화폐 금융상품 플랫폼 올림푸스
 https://steemit.com/olympuslabs/@jyp0184/olympus
