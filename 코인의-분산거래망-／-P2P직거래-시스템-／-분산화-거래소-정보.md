@@ -44,6 +44,13 @@ https://www.blockchainhub.kr/bbs/board.php?bo_table=ico&wr_id=373
 - 이더델타를 알아보자 (이더델타의 사용법까지 있음)
 https://steemit.com/kr/@twinbraid/5rmbke
 
+### 스펙트레 Spectre
+- https://spectre.ai/
+- 스펙트레(Spectre) - 탈중앙화 외환/디지털옵션 거래 플랫폼
+https://cafe.coinbang.co.kr/bbs_detail.php?bbs_num=140&tb=board_ico_data&id=&pg=&start=30
+- 스펙트레 한글 백서
+https://d1zzssn32v8b7a.cloudfront.net/media/ko/spectre_whitepaper.pdf
+
 ### 비트스퀘어
 - https://themerkle.com/top-4-peer-to-peer-bitcoin-trading-platforms/
 
