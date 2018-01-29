@@ -1,4 +1,4 @@
-## 코인의 분산거래망 / P2P직거래 시스템 / 분산화(혹은 탈중앙화) 거래소
+## 코인의 분산거래망 / P2P직거래 시스템 / 분산화(혹은 탈중앙화) 거래소 / 아토믹 스왑
 - 기존의 집중식 / 중앙화 거래소 문제점들
 https://steemit.com/kr/@comsamo/3mf89r
 - 중앙화 거래소들의 문제를 벗어나기 위한 노력의 일환
@@ -39,6 +39,10 @@ https://blog.kyber.network/%EC%B9%B4%EC%9D%B4%EB%B2%84-%EB%84%A4%ED%8A%B8%EC%9B%
 https://steemkr.com/kr-0xproject/@kr-0xproject/0x-project-and-and
 - 0X (ZRX) 코인! 탈중앙화 거래소의 표본
 http://dawnlight89.tistory.com/55
+
+### 코모도 Komodo 
+- [KMD] 아토믹 스왑(Atomic swap)에 대한 모든 것 (feat. Komodo)
+https://steemit.com/coinkorea/@goldenman/kmd-atomic-swap-feat-komodo
 
 ### 루프링 Loopling
 - 탈중앙화 거래소 관련 루프링(Loopring)코인에 관한 글
