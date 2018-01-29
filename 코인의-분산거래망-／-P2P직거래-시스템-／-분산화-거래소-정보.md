@@ -61,7 +61,9 @@ https://cafe.coinbang.co.kr/bbs_detail.php?bbs_num=140&tb=board_ico_data&id=&pg=
 - 스펙트레 한글 백서
 https://d1zzssn32v8b7a.cloudfront.net/media/ko/spectre_whitepaper.pdf
 
-### 비트스퀘어
+### Bisq (비스쿼 혹은 비트스퀘어) 
+- https://bisq.network/
+- 분산화된 에스크로 시스템
 - https://themerkle.com/top-4-peer-to-peer-bitcoin-trading-platforms/
 
 ### 코인탈 https://www.cointal.com/
