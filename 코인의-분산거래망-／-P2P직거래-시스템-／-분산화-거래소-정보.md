@@ -1,3 +1,5 @@
+[본 자료는 확정판이 아니며, 일부 오류를 계속 수정하고 있습니다]
+
 ## 코인의 분산거래망 / P2P직거래 시스템 / 분산화(혹은 탈중앙화) 거래소 / 아토믹 스왑 / DEX (Decentralized or Distributed Exchange)
 - 기존의 집중식 / 중앙화 거래소 문제점들
 https://steemit.com/kr/@comsamo/3mf89r
