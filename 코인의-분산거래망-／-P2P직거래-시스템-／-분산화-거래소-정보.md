@@ -12,7 +12,7 @@ https://goo.gl/zF6QSb
 https://t.me/joinchat/EDppuAzCHcOsyWXSMJs3fA
 
 ***
-## 플랫폼 방식이 아닌 탈중앙화 거래소
+## 프로토콜 방식이 아닌 탈중앙화 거래소
 
 ### 로컬비트코인즈 https://localbitcoins.com/
 - 로컬비트코인즈에는 에스크로(상호거래시 최소안전장치 : 어느 한 쪽이 거래실행 불성실시에 중간자가 롤백 가능) 기능이 있습니다. 혹시 이용하실 분은 초기에 소량으로 체크해 보시고(안전, 또 안전 확인차), 가능하면 신용가능한 상대방을 선택하는 것이 중요.
@@ -35,7 +35,7 @@ http://www.cryptocoin.kr/entry/%EB%A1%9C%EC%BB%AC%EB%B9%84%ED%8A%B8%EC%BD%94%EC%
 - 페이팔로 상당수 거래
 
 ***
-## 플랫폼 방식의 탈중앙화 거래망
+## 프로토콜/중계코인 방식의 분산화 거래시스템
 
 ### https://www.altcoin.io/
 - 다양한 알트코인까지도 취급
