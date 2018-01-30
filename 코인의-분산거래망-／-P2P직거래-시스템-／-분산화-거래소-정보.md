@@ -8,9 +8,10 @@ https://steemit.com/kr/@comsamo/3mf89r
 ### 본 페이지의 숏링크 
 https://goo.gl/zF6QSb
 
-
 ### 본 페이지와 관련된 대화방 (텔레그램 설치가 필요)
 https://t.me/joinchat/EDppuAzCHcOsyWXSMJs3fA
+
+* 플랫폼 방식이 아닌 탈중앙화 거래소
 
 ### 로컬비트코인즈 https://localbitcoins.com/
 - 로컬비트코인즈에는 에스크로(상호거래시 최소안전장치 : 어느 한 쪽이 거래실행 불성실시에 중간자가 롤백 가능) 기능이 있습니다. 혹시 이용하실 분은 초기에 소량으로 체크해 보시고(안전, 또 안전 확인차), 가능하면 신용가능한 상대방을 선택하는 것이 중요.
@@ -20,6 +21,19 @@ https://localbitcoins.com/sell-bitcoins-online/krw/
 http://bitcoinuserx.tistory.com/59
 - 로컬비트코인에서 비트코인 매매하기.
 http://www.cryptocoin.kr/entry/%EB%A1%9C%EC%BB%AC%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%EC%97%90%EC%84%9C-%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8-%EA%B5%AC%EC%9E%85%ED%95%98%EA%B8%B0-LocalBitcoinscom
+
+
+### 코인탈 https://www.cointal.com/
+- 에스크로 (제 3자가 보유하고 있고 거래에 관련된 두 당사자에게 필요한 자금의 지불을 규제하는 재정 약정) + 피드백 시스템 (평가를 위해).
+- 모든 cryptocurrencies에 대한 입금 또는 인출 한도가 없습니다.
+- BitGo Instant가 제공하는 다중 보안 Wallet (온 - 체인, 참가자 사이의 확인 및 인스턴트 트랜잭션을 허용).
+- 다양한 지원 플랫폼 (라이브 채팅, 전화 번호, 지원 티켓).
+- 제휴 프로그램 (사용자는 추천에 의해 만들어진 각 거래마다 백분율을 얻습니다.)
+- 2단계 인증 시스템을 필수로 만드는 해킹 방지 플랫폼 (DDoS, 피싱, 해킹 및 사기 방지 등)
+- 모바일 전용앱 
+- 페이팔로 상당수 거래
+
+* 플랫폼 방식의 탈중앙화 거래망
 
 ### https://www.altcoin.io/
 - 다양한 알트코인까지도 취급
@@ -70,16 +84,6 @@ https://d1zzssn32v8b7a.cloudfront.net/media/ko/spectre_whitepaper.pdf
 - 분산화된 에스크로 시스템
 - https://themerkle.com/top-4-peer-to-peer-bitcoin-trading-platforms/
 
-### 코인탈 https://www.cointal.com/
-- 에스크로 (제 3자가 보유하고 있고 거래에 관련된 두 당사자에게 필요한 자금의 지불을 규제하는 재정 약정) + 피드백 시스템 (평가를 위해).
-- 모든 cryptocurrencies에 대한 입금 또는 인출 한도가 없습니다.
-- BitGo Instant가 제공하는 다중 보안 Wallet (온 - 체인, 참가자 사이의 확인 및 인스턴트 트랜잭션을 허용).
-- 다양한 지원 플랫폼 (라이브 채팅, 전화 번호, 지원 티켓).
-- 제휴 프로그램 (사용자는 추천에 의해 만들어진 각 거래마다 백분율을 얻습니다.)
-- 2단계 인증 시스템을 필수로 만드는 해킹 방지 플랫폼 (DDoS, 피싱, 해킹 및 사기 방지 등)
-- 모바일 전용앱 
-- 페이팔로 상당수 거래
-
 ### https://cancoin.co/
 - P2P형 거래소
 
@@ -89,7 +93,7 @@ https://d1zzssn32v8b7a.cloudfront.net/media/ko/spectre_whitepaper.pdf
 - 탈중앙화 거래소 및 암호화폐 금융상품 플랫폼 올림푸스
 https://steemit.com/olympuslabs/@jyp0184/olympus
 
-### 기타
+* 기타
 - P2P 직거래 관련 4개 서비스 소개글 (영문)
 https://themerkle.com/top-4-peer-to-peer-bitcoin-trading-platforms/
 - 올해 가상화폐 거래소 트렌드 '분산화' (2018년도 1월 기사)
@@ -103,3 +107,4 @@ http://decenter.sedaily.com/NewsView/1RUKV8DOUN/GZ03
 - 거래 불이행 가능성 ==> 에스크로 서비스 이용으로 해소.
 - 일반 코인거래소보다 다소 비싼 거래 가격 ==> 어쩔 수 없는 듯.
 - 보이스 피싱 등에 직거래가 악용될 가능성 ==> 정상적인 통장을 사기 수금용으로 이용하는 패턴 등. 신용 있는 상대방을 선택할 필요.
+- 문제 발생시, 상담 가능한 Support Center가 없을 수 있음.
