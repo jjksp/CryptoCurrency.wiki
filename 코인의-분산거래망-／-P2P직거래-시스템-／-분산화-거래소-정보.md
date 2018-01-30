@@ -3,7 +3,7 @@
 https://steemit.com/kr/@comsamo/3mf89r
 - 중앙화 거래소들의 문제를 벗어나기 위한 노력의 일환
 
-## 링크
+## 링크 안내
 
 ### 본 페이지의 숏링크 
 https://goo.gl/zF6QSb
@@ -11,7 +11,8 @@ https://goo.gl/zF6QSb
 ### 본 페이지와 관련된 대화방 (텔레그램 설치가 필요)
 https://t.me/joinchat/EDppuAzCHcOsyWXSMJs3fA
 
-* 플랫폼 방식이 아닌 탈중앙화 거래소
+***
+## 플랫폼 방식이 아닌 탈중앙화 거래소
 
 ### 로컬비트코인즈 https://localbitcoins.com/
 - 로컬비트코인즈에는 에스크로(상호거래시 최소안전장치 : 어느 한 쪽이 거래실행 불성실시에 중간자가 롤백 가능) 기능이 있습니다. 혹시 이용하실 분은 초기에 소량으로 체크해 보시고(안전, 또 안전 확인차), 가능하면 신용가능한 상대방을 선택하는 것이 중요.
@@ -93,7 +94,8 @@ https://d1zzssn32v8b7a.cloudfront.net/media/ko/spectre_whitepaper.pdf
 - 탈중앙화 거래소 및 암호화폐 금융상품 플랫폼 올림푸스
 https://steemit.com/olympuslabs/@jyp0184/olympus
 
-* 기타
+***
+## 기타
 - P2P 직거래 관련 4개 서비스 소개글 (영문)
 https://themerkle.com/top-4-peer-to-peer-bitcoin-trading-platforms/
 - 올해 가상화폐 거래소 트렌드 '분산화' (2018년도 1월 기사)
