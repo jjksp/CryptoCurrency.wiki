@@ -54,7 +54,7 @@ https://www.blockchainhub.kr/bbs/board.php?bo_table=ico&wr_id=373
 - 이더델타를 알아보자 (이더델타의 사용법까지 있음)
 https://steemit.com/kr/@twinbraid/5rmbke
 
-### 웨이브스 Waves 
+### 웨이브즈 Waves 
 - 개발자가 자신의 블록체인 토큰을 만들고 DEX를 통해 교환 가능.
 https://wavesplatform.com/
 
