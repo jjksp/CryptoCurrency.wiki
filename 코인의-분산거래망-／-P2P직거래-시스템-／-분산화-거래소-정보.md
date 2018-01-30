@@ -34,6 +34,16 @@ http://www.cryptocoin.kr/entry/%EB%A1%9C%EC%BB%AC%EB%B9%84%ED%8A%B8%EC%BD%94%EC%
 - 모바일 전용앱 
 - 페이팔로 상당수 거래
 
+### Bisq (비스쿼 혹은 비트스퀘어) 
+- https://bisq.network/
+- 분산화된 에스크로 시스템
+- https://themerkle.com/top-4-peer-to-peer-bitcoin-trading-platforms/
+
+### https://cancoin.co/
+- P2P형 거래소
+
+### https://blocknet.co
+
 ***
 ## 프로토콜/중계코인 방식의 분산화 거래시스템
 
@@ -89,16 +99,6 @@ https://www.clien.net/service/board/cm_vcoin/11700584
 https://cafe.coinbang.co.kr/bbs_detail.php?bbs_num=140&tb=board_ico_data&id=&pg=&start=30
 - 스펙트레 한글 백서
 https://d1zzssn32v8b7a.cloudfront.net/media/ko/spectre_whitepaper.pdf
-
-### Bisq (비스쿼 혹은 비트스퀘어) 
-- https://bisq.network/
-- 분산화된 에스크로 시스템
-- https://themerkle.com/top-4-peer-to-peer-bitcoin-trading-platforms/
-
-### https://cancoin.co/
-- P2P형 거래소
-
-### https://blocknet.co
 
 ### Olympus 올림푸스
 - 탈중앙화 거래소 및 암호화폐 금융상품 플랫폼 올림푸스
