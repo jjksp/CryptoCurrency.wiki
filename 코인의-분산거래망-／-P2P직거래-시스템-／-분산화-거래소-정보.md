@@ -34,7 +34,8 @@ http://www.cryptocoin.kr/entry/%EB%A1%9C%EC%BB%AC%EB%B9%84%ED%8A%B8%EC%BD%94%EC%
 - 모바일 전용앱 
 - 페이팔로 상당수 거래
 
-* 플랫폼 방식의 탈중앙화 거래망
+***
+## 플랫폼 방식의 탈중앙화 거래망
 
 ### https://www.altcoin.io/
 - 다양한 알트코인까지도 취급
@@ -72,6 +73,15 @@ https://steemit.com/kr/@twinbraid/5rmbke
 ### 웨이브즈 Waves 
 - 개발자가 자신의 블록체인 토큰을 만들고 DEX를 통해 교환 가능.
 https://wavesplatform.com/
+
+### HSR
+- 2018년 최대 유망주가 될 코인 : HSR/HCash 넌 누구냐? (아래 동일 글에 대한 댓글들이 다양함)
+https://steemit.com/kr/@jayh/2018-hsr-hcash
+https://www.clien.net/service/board/cm_vcoin/11700584
+
+### KuCoin
+
+### ARK
 
 ### 스펙트레 Spectre
 - https://spectre.ai/
