@@ -71,6 +71,12 @@ https://www.youtube.com/watch?v=ySULU50B6zk
 - 분산화된 에스크로 시스템
 - https://themerkle.com/top-4-peer-to-peer-bitcoin-trading-platforms/
 
+### 스텔라 Stellar
+- 스텔라, 분권형 거래시스템 오픈 등 2018 로드맵 발표
+http://decenter.sedaily.com/NewsView/1RUKV8DOUN/GZ03
+- FairX - 법정화폐로 트레이딩이 가능한 스텔라루멘과 IBM의 합작 거래소
+https://steemit.com/coinkorea/@hanee/fairx-ibm
+
 ### 오미세고 OmiseGo
 - 오미세고 위키
 https://ko.wikipedia.org/wiki/%EC%98%A4%EB%AF%B8%EC%84%B8%EA%B3%A0
@@ -160,8 +166,6 @@ https://themerkle.com/top-4-peer-to-peer-bitcoin-trading-platforms/
 http://www.fntimes.com/html/view.php?ud=201801072323508522dd55077bc2_18
 - 탈중앙화 거래소 시대로 ...
 https://steemit.com/coinkorea/@wishman/3wwpn9
-- 스텔라, 분권형 거래시스템 오픈 등 2018 로드맵 발표
-http://decenter.sedaily.com/NewsView/1RUKV8DOUN/GZ03
 
 ## 코인 직거래 리스크 종류
 - 거래 불이행 가능성 ==> 에스크로 서비스 이용으로 해소.
