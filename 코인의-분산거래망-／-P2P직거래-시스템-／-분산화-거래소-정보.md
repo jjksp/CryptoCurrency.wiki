@@ -49,6 +49,8 @@ http://www.cryptocoin.kr/entry/%EB%A1%9C%EC%BB%AC%EB%B9%84%ED%8A%B8%EC%BD%94%EC%
 http://mycoffeetweets.tistory.com/571
 - 아토믹 스왑 지갑 관련 (기계 번역)
 http://translate.google.com/translate?hl=ko&sl=auto&tl=ko&u=https://news.bitcoin.com/altcoin-io-exchange-first-to-launch-gui-atomic-swap-alpha-wallet/
+- Atomic Swap Wallet - How It Works Tutorial (Beta Release)
+https://www.youtube.com/watch?v=ySULU50B6zk
 
 ### Bisq (비스쿼 혹은 비트스퀘어) 
 - https://bisq.network/
