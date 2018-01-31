@@ -40,9 +40,13 @@ http://www.cryptocoin.kr/entry/%EB%A1%9C%EC%BB%AC%EB%B9%84%ED%8A%B8%EC%BD%94%EC%
 - P2P형 거래소. 에스크로 지원.
 - http://bitcoinuserx.tistory.com/37 [경제적 자유를 위한 순항일지]
 
-
 ### https://cancoin.co/
 - P2P형 거래소
+
+### https://changelly.com/
+- 봇거래에 의한 코인 환전소
+- 가상화폐 환전소 체인질리 Changelly 신용카드 코인구매 가능
+http://www.cryptocoin.kr/entry/%EA%B0%80%EC%83%81%ED%99%94%ED%8F%90-%ED%99%98%EC%A0%84%EC%86%8C-%EC%B2%B4%EC%9D%B8%EC%A7%88%EB%A6%AC-Changelly-%EC%8B%A0%EC%9A%A9%EC%B9%B4%EB%93%9C-%EC%BD%94%EC%9D%B8%EA%B5%AC%EB%A7%A4-%EA%B0%80%EB%8A%A5
 
 ***
 ## 프로토콜/아토믹스왑/중계토큰 방식의 분산화 거래시스템
