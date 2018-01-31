@@ -57,6 +57,8 @@ http://translate.google.com/translate?hl=ko&sl=auto&tl=ko&u=https://news.bitcoin
 
 ### BarterDEX
 - https://barterdex.supernet.org/
+- How to Swap Komodo to Litecoin in BarterDEX - an atomic swap demonstration
+https://www.youtube.com/watch?v=bf371VQRh0M
 
 ### 카이버 네트워크 Kyber Network
 - 로이 루 카이버 CEO “거래소없는 암호화폐 거래서비스 4월 문연다”
