@@ -68,7 +68,7 @@ https://steemkr.com/kr-0xproject/@kr-0xproject/0x-project-and-and
 - 0X (ZRX) 코인! 탈중앙화 거래소의 표본
 http://dawnlight89.tistory.com/55
 
-### Cosmos 코스모스 (토큰으로 아톰 이용)
+### 코스모스 Cosmos (토큰으로 아톰 이용)
 - 코스모스(텐더민트)에 대해 -About Cosmos(Tendermint)
 http://www.seunghwanhan.com/2016/09/about-cosmostendermint.html
 - 코스모스는 무엇인가?
