@@ -68,11 +68,19 @@ https://steemkr.com/kr-0xproject/@kr-0xproject/0x-project-and-and
 - 0X (ZRX) 코인! 탈중앙화 거래소의 표본
 http://dawnlight89.tistory.com/55
 
+### 웨이브즈 Waves 
+- 개발자가 자신의 블록체인 토큰을 만들고 DEX를 통해 교환 가능.
+https://wavesplatform.com/
+
 ### 카이버 네트워크 Kyber Network
 - 로이 루 카이버 CEO “거래소없는 암호화폐 거래서비스 4월 문연다”
 http://decenter.sedaily.com/NewsView/1RUKCNN9NS
 - 카이버 네트워크와 Enigma의 전략적 파트너십 발표
 https://blog.kyber.network/%EC%B9%B4%EC%9D%B4%EB%B2%84-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC%EC%99%80-enigma%EC%9D%98-%EC%A0%84%EB%9E%B5%EC%A0%81-%ED%8C%8C%ED%8A%B8%EB%84%88%EC%8B%AD-%EB%B0%9C%ED%91%9C-8d8a157768f3
+
+### 코모도 Komodo 
+- [KMD] 아토믹 스왑(Atomic swap)에 대한 모든 것 (feat. Komodo)
+https://steemit.com/coinkorea/@goldenman/kmd-atomic-swap-feat-komodo
 
 ### BarterDEX
 - https://barterdex.supernet.org/
@@ -83,23 +91,25 @@ https://www.youtube.com/watch?v=6nKj8PZLcWE
 - How to Swap Komodo to Litecoin in BarterDEX - an atomic swap demonstration
 https://www.youtube.com/watch?v=bf371VQRh0M
 
-### 코모도 Komodo 
-- [KMD] 아토믹 스왑(Atomic swap)에 대한 모든 것 (feat. Komodo)
-https://steemit.com/coinkorea/@goldenman/kmd-atomic-swap-feat-komodo
-
 ### 루프링 Loopling
 - 탈중앙화 거래소 관련 루프링(Loopring)코인에 관한 글
 https://blog.naver.com/jruits/221093456727
+
+### 코스모스 Cosmos (토큰으로 아톰 이용)
+- 코스모스(텐더민트)에 대해 -About Cosmos(Tendermint)
+http://www.seunghwanhan.com/2016/09/about-cosmostendermint.html
+- 코스모스는 무엇인가?
+https://steemit.com/kr/@publicworker/1
+- 코스모스의 아톰토큰
+https://www.ddengle.com/board_free_voted/1353880
+- 코스모스와 이더리움의 상하이 협정
+http://www.seunghwanhan.com/2017/10/blog-post.html
 
 ### 이더델타 EtherDelta
 - 이더델타 한글 정보 (한글 백서 PDF도 있음)
 https://www.blockchainhub.kr/bbs/board.php?bo_table=ico&wr_id=373
 - 이더델타를 알아보자 (이더델타의 사용법까지 있음)
 https://steemit.com/kr/@twinbraid/5rmbke
-
-### 웨이브즈 Waves 
-- 개발자가 자신의 블록체인 토큰을 만들고 DEX를 통해 교환 가능.
-https://wavesplatform.com/
 
 ### HSR
 - 2018년 최대 유망주가 될 코인 : HSR/HCash 넌 누구냐? (아래 동일 글에 대한 댓글들이 다양함)
