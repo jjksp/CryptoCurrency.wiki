@@ -41,7 +41,7 @@ http://www.cryptocoin.kr/entry/%EB%A1%9C%EC%BB%AC%EB%B9%84%ED%8A%B8%EC%BD%94%EC%
 ### https://blocknet.co
 
 ***
-## 프로토콜/아토믹스왑/중계코인 방식의 분산화 거래시스템
+## 프로토콜/아토믹스왑/중계토큰 방식의 분산화 거래시스템
 
 ### https://www.altcoin.io/
 - 다양한 알트코인까지도 취급
@@ -67,6 +67,16 @@ https://blog.kyber.network/%EC%B9%B4%EC%9D%B4%EB%B2%84-%EB%84%A4%ED%8A%B8%EC%9B%
 https://steemkr.com/kr-0xproject/@kr-0xproject/0x-project-and-and
 - 0X (ZRX) 코인! 탈중앙화 거래소의 표본
 http://dawnlight89.tistory.com/55
+
+### Cosmos 코스모스 (토큰으로 아톰 이용)
+- 코스모스(텐더민트)에 대해 -About Cosmos(Tendermint)
+http://www.seunghwanhan.com/2016/09/about-cosmostendermint.html
+- 코스모스는 무엇인가?
+https://steemit.com/kr/@publicworker/1
+- 코스모스의 아톰토큰
+https://www.ddengle.com/board_free_voted/1353880
+- 코스모스와 이더리움의 상하이 협정
+http://www.seunghwanhan.com/2017/10/blog-post.html
 
 ### BarterDEX
 - https://barterdex.supernet.org/
