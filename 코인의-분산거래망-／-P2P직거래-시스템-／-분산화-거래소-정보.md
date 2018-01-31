@@ -115,7 +115,7 @@ https://www.blockchainhub.kr/bbs/board.php?bo_table=ico&wr_id=373
 - 이더델타를 알아보자 (이더델타의 사용법까지 있음)
 https://steemit.com/kr/@twinbraid/5rmbke
 
-### HSR
+### HSR ==> HCash (메인넷)
 - 2018년 최대 유망주가 될 코인 : HSR/HCash 넌 누구냐? (아래 동일 글에 대한 댓글들이 다양함)
 https://steemit.com/kr/@jayh/2018-hsr-hcash
 https://www.clien.net/service/board/cm_vcoin/11700584
