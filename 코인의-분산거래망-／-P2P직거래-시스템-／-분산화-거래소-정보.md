@@ -38,8 +38,6 @@ http://www.cryptocoin.kr/entry/%EB%A1%9C%EC%BB%AC%EB%B9%84%ED%8A%B8%EC%BD%94%EC%
 ### https://cancoin.co/
 - P2P형 거래소
 
-### https://blocknet.co
-
 ***
 ## 프로토콜/아토믹스왑/중계토큰 방식의 분산화 거래시스템
 
@@ -130,6 +128,8 @@ https://d1zzssn32v8b7a.cloudfront.net/media/ko/spectre_whitepaper.pdf
 ### Olympus 올림푸스
 - 탈중앙화 거래소 및 암호화폐 금융상품 플랫폼 올림푸스
 https://steemit.com/olympuslabs/@jyp0184/olympus
+
+### https://blocknet.co
 
 ***
 ## 기타
