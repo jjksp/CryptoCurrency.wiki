@@ -25,7 +25,6 @@ http://bitcoinuserx.tistory.com/59
 - 로컬비트코인에서 비트코인 매매하기.
 http://www.cryptocoin.kr/entry/%EB%A1%9C%EC%BB%AC%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%EC%97%90%EC%84%9C-%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8-%EA%B5%AC%EC%9E%85%ED%95%98%EA%B8%B0-LocalBitcoinscom
 
-
 ### 코인탈 https://www.cointal.com/
 - 에스크로 (제 3자가 보유하고 있고 거래에 관련된 두 당사자에게 필요한 자금의 지불을 규제하는 재정 약정) + 피드백 시스템 (평가를 위해).
 - 모든 cryptocurrencies에 대한 입금 또는 인출 한도가 없습니다.
@@ -42,7 +41,7 @@ http://www.cryptocoin.kr/entry/%EB%A1%9C%EC%BB%AC%EB%B9%84%ED%8A%B8%EC%BD%94%EC%
 ### https://blocknet.co
 
 ***
-## 프로토콜/중계코인 방식의 분산화 거래시스템
+## 프로토콜/아토믹스왑/중계코인 방식의 분산화 거래시스템
 
 ### https://www.altcoin.io/
 - 다양한 알트코인까지도 취급
@@ -55,6 +54,9 @@ http://translate.google.com/translate?hl=ko&sl=auto&tl=ko&u=https://news.bitcoin
 - https://bisq.network/
 - 분산화된 에스크로 시스템
 - https://themerkle.com/top-4-peer-to-peer-bitcoin-trading-platforms/
+
+### BarterDEX
+- https://barterdex.supernet.org/
 
 ### 카이버 네트워크 Kyber Network
 - 로이 루 카이버 CEO “거래소없는 암호화폐 거래서비스 4월 문연다”
