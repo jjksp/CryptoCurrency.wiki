@@ -57,6 +57,8 @@ http://translate.google.com/translate?hl=ko&sl=auto&tl=ko&u=https://news.bitcoin
 
 ### BarterDEX
 - https://barterdex.supernet.org/
+- BarterDEX HUSH Atomic Swap
+https://www.youtube.com/watch?v=6nKj8PZLcWE
 - How to Swap Komodo to Litecoin in BarterDEX - an atomic swap demonstration
 https://www.youtube.com/watch?v=bf371VQRh0M
 
