@@ -36,11 +36,6 @@ http://www.cryptocoin.kr/entry/%EB%A1%9C%EC%BB%AC%EB%B9%84%ED%8A%B8%EC%BD%94%EC%
 - 모바일 전용앱 
 - 페이팔로 상당수 거래
 
-### Bisq (비스쿼 혹은 비트스퀘어) 
-- https://bisq.network/
-- 분산화된 에스크로 시스템
-- https://themerkle.com/top-4-peer-to-peer-bitcoin-trading-platforms/
-
 ### https://cancoin.co/
 - P2P형 거래소
 
@@ -55,6 +50,11 @@ http://www.cryptocoin.kr/entry/%EB%A1%9C%EC%BB%AC%EB%B9%84%ED%8A%B8%EC%BD%94%EC%
 http://mycoffeetweets.tistory.com/571
 - 아토믹 스왑 지갑 관련 (기계 번역)
 http://translate.google.com/translate?hl=ko&sl=auto&tl=ko&u=https://news.bitcoin.com/altcoin-io-exchange-first-to-launch-gui-atomic-swap-alpha-wallet/
+
+### Bisq (비스쿼 혹은 비트스퀘어) 
+- https://bisq.network/
+- 분산화된 에스크로 시스템
+- https://themerkle.com/top-4-peer-to-peer-bitcoin-trading-platforms/
 
 ### 카이버 네트워크 Kyber Network
 - 로이 루 카이버 CEO “거래소없는 암호화폐 거래서비스 4월 문연다”
