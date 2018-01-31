@@ -47,6 +47,12 @@ http://www.cryptocoin.kr/entry/%EB%A1%9C%EC%BB%AC%EB%B9%84%ED%8A%B8%EC%BD%94%EC%
 - 봇거래에 의한 코인 환전소
 - 가상화폐 환전소 체인질리 Changelly 신용카드 코인구매 가능
 http://www.cryptocoin.kr/entry/%EA%B0%80%EC%83%81%ED%99%94%ED%8F%90-%ED%99%98%EC%A0%84%EC%86%8C-%EC%B2%B4%EC%9D%B8%EC%A7%88%EB%A6%AC-Changelly-%EC%8B%A0%EC%9A%A9%EC%B9%B4%EB%93%9C-%EC%BD%94%EC%9D%B8%EA%B5%AC%EB%A7%A4-%EA%B0%80%EB%8A%A5
+- 체인질리로 비트코인(BTC)을 리플(XRP)로 교환 & 보유 이유
+https://m.blog.naver.com/PostView.nhn?blogId=silvury&logNo=221166325662&targetKeyword=&targetRecommendationCode=1
+- 체인질리닷컴/Changelly.com 에 BCN을 팔아 보자.
+http://talkit.tistory.com/430
+- 암호화폐 해외구매 사이트 2곳 리뷰 - 체인질리 & 코인마마
+http://blog.naver.com/PostView.nhn?blogId=silvury14&logNo=221175273560&parentCategoryNo=&categoryNo=49&viewDate=&isShowPopularPosts=true&from=search
 
 ***
 ## 프로토콜/아토믹스왑/중계토큰 방식의 분산화 거래시스템
