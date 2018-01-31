@@ -57,6 +57,10 @@ https://www.youtube.com/watch?v=ySULU50B6zk
 - 분산화된 에스크로 시스템
 - https://themerkle.com/top-4-peer-to-peer-bitcoin-trading-platforms/
 
+### 오미세고 OmiseGo
+- 오미세고 위키
+https://ko.wikipedia.org/wiki/%EC%98%A4%EB%AF%B8%EC%84%B8%EA%B3%A0
+
 ### 카이버 네트워크 Kyber Network
 - 로이 루 카이버 CEO “거래소없는 암호화폐 거래서비스 4월 문연다”
 http://decenter.sedaily.com/NewsView/1RUKCNN9NS
