@@ -109,6 +109,7 @@ https://steemit.com/olympuslabs/@jyp0184/olympus
 
 ***
 ## 기타
+- DEX (분산 형 EXCHANGE) 란 무엇입니까? (영문, 탈중앙화 거래의 장단점 기재)
 - 탈중앙화 거래소(DEX)와 P2P 거래란?
 http://coinnews.tistory.com/15
 - P2P 직거래 관련 4개 서비스 소개글 (영문)
