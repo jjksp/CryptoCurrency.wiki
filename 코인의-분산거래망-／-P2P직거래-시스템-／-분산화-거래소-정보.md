@@ -55,13 +55,6 @@ http://translate.google.com/translate?hl=ko&sl=auto&tl=ko&u=https://news.bitcoin
 - 분산화된 에스크로 시스템
 - https://themerkle.com/top-4-peer-to-peer-bitcoin-trading-platforms/
 
-### BarterDEX
-- https://barterdex.supernet.org/
-- BarterDEX HUSH Atomic Swap
-https://www.youtube.com/watch?v=6nKj8PZLcWE
-- How to Swap Komodo to Litecoin in BarterDEX - an atomic swap demonstration
-https://www.youtube.com/watch?v=bf371VQRh0M
-
 ### 카이버 네트워크 Kyber Network
 - 로이 루 카이버 CEO “거래소없는 암호화폐 거래서비스 4월 문연다”
 http://decenter.sedaily.com/NewsView/1RUKCNN9NS
@@ -74,6 +67,15 @@ https://blog.kyber.network/%EC%B9%B4%EC%9D%B4%EB%B2%84-%EB%84%A4%ED%8A%B8%EC%9B%
 https://steemkr.com/kr-0xproject/@kr-0xproject/0x-project-and-and
 - 0X (ZRX) 코인! 탈중앙화 거래소의 표본
 http://dawnlight89.tistory.com/55
+
+### BarterDEX
+- https://barterdex.supernet.org/
+- BarterDEX in 5 minutes - Install and run BarterDEX and do an atomic swap
+https://www.youtube.com/watch?v=RaA7m50V5pk
+- BarterDEX HUSH Atomic Swap
+https://www.youtube.com/watch?v=6nKj8PZLcWE
+- How to Swap Komodo to Litecoin in BarterDEX - an atomic swap demonstration
+https://www.youtube.com/watch?v=bf371VQRh0M
 
 ### 코모도 Komodo 
 - [KMD] 아토믹 스왑(Atomic swap)에 대한 모든 것 (feat. Komodo)
