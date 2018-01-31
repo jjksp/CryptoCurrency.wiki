@@ -119,6 +119,8 @@ https://steemit.com/kr/@twinbraid/5rmbke
 - 2018년 최대 유망주가 될 코인 : HSR/HCash 넌 누구냐? (아래 동일 글에 대한 댓글들이 다양함)
 https://steemit.com/kr/@jayh/2018-hsr-hcash
 https://www.clien.net/service/board/cm_vcoin/11700584
+- Hcash(Hsr) 코인에 대해서 그리고 끊기지 않는 스캠 논쟁에 대해서.
+https://steemit.com/coinkorea/@areyoucrazy/hcash-hsr
 
 ### KuCoin
 
