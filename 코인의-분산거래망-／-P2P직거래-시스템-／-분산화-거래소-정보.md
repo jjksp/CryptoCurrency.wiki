@@ -1,4 +1,4 @@
-[본 자료는 확정판이 아니며, 일부 오류를 계속 수정하고 있습니다]
+[본 자료는 확정판이 아니며, 신규 정보와 오류가 확인되면 계속 추가/수정하고 있습니다]
 
 ## 코인의 분산거래망 / P2P직거래 시스템 / 분산화(혹은 탈중앙화) 거래소 / 아토믹 스왑 / DEX (Decentralized or Distributed Exchange)
 - 기존의 집중식 / 중앙화 거래소 문제점들
@@ -14,7 +14,7 @@ https://goo.gl/zF6QSb
 https://t.me/joinchat/EDppuAzCHcOsyWXSMJs3fA
 
 ***
-## 1대1 트레이딩 중계 방식의 거래소 (완전한 탈중앙화 거래소는 아님)
+## 1대1 직거래 중계 방식의 거래소 (완전한 탈중앙화 거래소는 아님)
 
 ### 로컬비트코인즈 https://localbitcoins.com/
 - 로컬비트코인즈에는 에스크로(상호거래시 최소안전장치 : 어느 한 쪽이 거래실행 불성실시에 중간자가 롤백 가능) 기능이 있습니다. 혹시 이용하실 분은 초기에 소량으로 체크해 보시고(안전, 또 안전 확인차), 가능하면 신용가능한 상대방을 선택하는 것이 중요.
@@ -62,8 +62,9 @@ http://decenter.sedaily.com/NewsView/1RUKCNN9NS
 - 카이버 네트워크와 Enigma의 전략적 파트너십 발표
 https://blog.kyber.network/%EC%B9%B4%EC%9D%B4%EB%B2%84-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC%EC%99%80-enigma%EC%9D%98-%EC%A0%84%EB%9E%B5%EC%A0%81-%ED%8C%8C%ED%8A%B8%EB%84%88%EC%8B%AD-%EB%B0%9C%ED%91%9C-8d8a157768f3
 
-### 0x Portal
--  직접 1:1로 이더리움 토큰들을 거래 할 수 있는 툴 공개.
+### 0x (ZRX)
+- ERC20 토큰의 교환을 용이하게 하는 프로토콜.
+- 1:1 직거래로 이더리움 토큰들을 거래 할 수 있는 툴 공개.
 https://steemkr.com/kr-0xproject/@kr-0xproject/0x-project-and-and
 - 0X (ZRX) 코인! 탈중앙화 거래소의 표본
 http://dawnlight89.tistory.com/55
