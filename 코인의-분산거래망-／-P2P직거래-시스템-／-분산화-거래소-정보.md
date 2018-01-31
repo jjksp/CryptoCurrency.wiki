@@ -61,12 +61,6 @@ https://www.youtube.com/watch?v=ySULU50B6zk
 - 오미세고 위키
 https://ko.wikipedia.org/wiki/%EC%98%A4%EB%AF%B8%EC%84%B8%EA%B3%A0
 
-### 카이버 네트워크 Kyber Network
-- 로이 루 카이버 CEO “거래소없는 암호화폐 거래서비스 4월 문연다”
-http://decenter.sedaily.com/NewsView/1RUKCNN9NS
-- 카이버 네트워크와 Enigma의 전략적 파트너십 발표
-https://blog.kyber.network/%EC%B9%B4%EC%9D%B4%EB%B2%84-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC%EC%99%80-enigma%EC%9D%98-%EC%A0%84%EB%9E%B5%EC%A0%81-%ED%8C%8C%ED%8A%B8%EB%84%88%EC%8B%AD-%EB%B0%9C%ED%91%9C-8d8a157768f3
-
 ### 0x (ZRX)
 - ERC20 토큰의 교환을 용이하게 하는 프로토콜.
 - 1:1 직거래로 이더리움 토큰들을 거래 할 수 있는 툴 공개.
@@ -74,15 +68,11 @@ https://steemkr.com/kr-0xproject/@kr-0xproject/0x-project-and-and
 - 0X (ZRX) 코인! 탈중앙화 거래소의 표본
 http://dawnlight89.tistory.com/55
 
-### 코스모스 Cosmos (토큰으로 아톰 이용)
-- 코스모스(텐더민트)에 대해 -About Cosmos(Tendermint)
-http://www.seunghwanhan.com/2016/09/about-cosmostendermint.html
-- 코스모스는 무엇인가?
-https://steemit.com/kr/@publicworker/1
-- 코스모스의 아톰토큰
-https://www.ddengle.com/board_free_voted/1353880
-- 코스모스와 이더리움의 상하이 협정
-http://www.seunghwanhan.com/2017/10/blog-post.html
+### 카이버 네트워크 Kyber Network
+- 로이 루 카이버 CEO “거래소없는 암호화폐 거래서비스 4월 문연다”
+http://decenter.sedaily.com/NewsView/1RUKCNN9NS
+- 카이버 네트워크와 Enigma의 전략적 파트너십 발표
+https://blog.kyber.network/%EC%B9%B4%EC%9D%B4%EB%B2%84-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC%EC%99%80-enigma%EC%9D%98-%EC%A0%84%EB%9E%B5%EC%A0%81-%ED%8C%8C%ED%8A%B8%EB%84%88%EC%8B%AD-%EB%B0%9C%ED%91%9C-8d8a157768f3
 
 ### BarterDEX
 - https://barterdex.supernet.org/
