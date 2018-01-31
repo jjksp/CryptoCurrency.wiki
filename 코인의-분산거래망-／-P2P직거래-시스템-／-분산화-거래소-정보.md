@@ -35,6 +35,12 @@ http://www.cryptocoin.kr/entry/%EB%A1%9C%EC%BB%AC%EB%B9%84%ED%8A%B8%EC%BD%94%EC%
 - 모바일 전용앱 
 - 페이팔로 상당수 거래
 
+### https://www.bitquick.co
+
+- P2P형 거래소. 에스크로 지원.
+- http://bitcoinuserx.tistory.com/37 [경제적 자유를 위한 순항일지]
+
+
 ### https://cancoin.co/
 - P2P형 거래소
 
