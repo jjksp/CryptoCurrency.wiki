@@ -23,8 +23,11 @@ https://www.okex.com/
 
 ### 후오비 프로 Huobi Pro 
 - P2P 거래 플랫폼 : 홍콩
+https://www.huobi.pro/ko-kr/
 - 가상화폐 거래소 폐쇄한 중국에서 벌어진 일 (서버는 아프리카 세이셀 공화국 소재)
 http://www.newspim.com/news/view/20180116000146
+- 후오비 프로(Huobi pro) 가입절차부터 개인적인 평입니다.
+https://steemit.com/kr-newbie/@yespainnogain/huobi-pro
 
 ### 쿠코인 KuCoin 
 - P2P 거래 플랫폼 : 홍콩
