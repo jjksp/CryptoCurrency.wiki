@@ -20,6 +20,8 @@ https://t.me/joinchat/EDppuAzCHcOsyWXSMJs3fA
 - P2P 거래 플랫폼 : 홍콩
 https://www.okex.com/
 - 2018년 2월 1일 기준, 세계 암호화폐 거래소 거래량 2위.
+- 中 후오비·OK코인, 암호화폐 합법거래수단 찾았다.
+http://cnews.getnews.co.kr/view.php?ud=20171101140148836742246731f3_16
 
 ### 후오비 프로 Huobi Pro 
 - P2P 거래 플랫폼 : 홍콩
