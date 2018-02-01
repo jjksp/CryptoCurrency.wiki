@@ -16,13 +16,17 @@ https://t.me/joinchat/EDppuAzCHcOsyWXSMJs3fA
 ***
 ## 1대1 직거래 중계 방식의 거래소 (완전한 탈중앙화 거래소는 아님)
 
-### OKEx 오케이엑스
+### 오케이엑스 OKEx
 - P2P 거래 플랫폼 : 홍콩
 https://www.okex.com/
 - 2018년 2월 1일 기준, 세계 암호화폐 거래소 거래량 2위.
 
-### Huobi Pro 후오비 프로
+### 후오비 프로 Huobi Pro 
 - P2P 거래 플랫폼 : 홍콩
+
+### 쿠코인 KuCoin 
+- P2P 거래
+https://www.kucoin.com/
 
 ### 로컬비트코인즈 https://localbitcoins.com/
 - 로컬비트코인즈에는 에스크로(상호거래시 최소안전장치 : 어느 한 쪽이 거래실행 불성실시에 중간자가 롤백 가능) 기능이 있습니다. 혹시 이용하실 분은 초기에 소량으로 체크해 보시고(안전, 또 안전 확인차), 가능하면 신용가능한 상대방을 선택하는 것이 중요.
@@ -145,8 +149,6 @@ https://steemit.com/kr/@jayh/2018-hsr-hcash
 https://www.clien.net/service/board/cm_vcoin/11700584
 - Hcash(Hsr) 코인에 대해서 그리고 끊기지 않는 스캠 논쟁에 대해서.
 https://steemit.com/coinkorea/@areyoucrazy/hcash-hsr
-
-### KuCoin
 
 ### ARK
 
