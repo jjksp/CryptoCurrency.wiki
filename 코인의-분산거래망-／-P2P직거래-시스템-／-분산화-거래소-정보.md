@@ -150,6 +150,9 @@ https://www.clien.net/service/board/cm_vcoin/11700584
 - Hcash(Hsr) 코인에 대해서 그리고 끊기지 않는 스캠 논쟁에 대해서.
 https://steemit.com/coinkorea/@areyoucrazy/hcash-hsr
 
+### 쿠코인 KuCoin 
+- 탈중앙화 거래 목적의 코인
+
 ### ARK
 
 ### 스펙트레 Spectre
