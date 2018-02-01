@@ -14,7 +14,7 @@ https://goo.gl/zF6QSb
 https://t.me/joinchat/EDppuAzCHcOsyWXSMJs3fA
 
 ***
-## 1대1 직거래 중계 방식의 거래소 (완전한 탈중앙화 거래소는 아님)
+## P대P 직거래 중계 방식의 거래소 (완전한 탈중앙화 거래소는 아님)
 
 ### 오케이엑스 OKEx
 - P2P 거래 플랫폼 : 홍콩
