@@ -35,6 +35,12 @@ http://www.cryptocoin.kr/entry/%EB%A1%9C%EC%BB%AC%EB%B9%84%ED%8A%B8%EC%BD%94%EC%
 - 모바일 전용앱 
 - 페이팔로 상당수 거래
 
+### OKEx 오케이엑스
+- P2P 거래 플랫폼 : 홍콩
+
+### Huobi Pro 후오비 프로
+- P2P 거래 플랫폼 : 홍콩
+
 ### https://www.bitquick.co
 
 - P2P형 거래소. 에스크로 지원.
