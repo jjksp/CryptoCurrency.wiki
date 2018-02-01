@@ -23,6 +23,8 @@ https://www.okex.com/
 
 ### 후오비 프로 Huobi Pro 
 - P2P 거래 플랫폼 : 홍콩
+- 가상화폐 거래소 폐쇄한 중국에서 벌어진 일 (서버는 아프리카 세이셀 공화국 소재)
+http://www.newspim.com/news/view/20180116000146
 
 ### 쿠코인 KuCoin 
 - P2P 거래 플랫폼 : 홍콩
@@ -153,8 +155,6 @@ https://www.clien.net/service/board/cm_vcoin/11700584
 https://steemit.com/coinkorea/@areyoucrazy/hcash-hsr
 
 ### 쿠코인 KuCoin 
-- P2P 거래 플랫폼 : 홍콩
-https://www.kucoin.com/
 - 쿠코인(Kucoin)이란 무엇입니까
 http://thaitravel.xyz/183
 - 쿠코인(Kucoin) 거래소와 KCS토큰
