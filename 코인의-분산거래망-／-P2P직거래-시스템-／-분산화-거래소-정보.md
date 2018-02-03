@@ -39,7 +39,7 @@ https://www.kucoin.com/
 - 쿠코인(Kucoin) 거래소와 KCS토큰
 https://steemit.com/kr/@ddaradan/kucoin-kcs
 
-### P2P코잉
+### P2P코잉 P2PCoing
 - 한국발 P2P 거래 플랫폼
 http://p2pcoing.com/
 
@@ -164,6 +164,11 @@ https://steemit.com/kr/@jayh/2018-hsr-hcash
 https://www.clien.net/service/board/cm_vcoin/11700584
 - Hcash(Hsr) 코인에 대해서 그리고 끊기지 않는 스캠 논쟁에 대해서.
 https://steemit.com/coinkorea/@areyoucrazy/hcash-hsr
+
+### 메트로놈 Metronome (MTN)
+http://www.metronome.io
+- 진정한 탈 중앙화 코인 메트로놈을 소개합니다.
+https://steemit.com/mtn/@da5540/zkl5k
 
 ### 쿠코인 KuCoin 
 - 쿠코인(Kucoin)이란 무엇입니까
