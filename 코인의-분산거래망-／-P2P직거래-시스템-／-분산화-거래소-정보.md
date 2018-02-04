@@ -91,6 +91,7 @@ http://blog.naver.com/PostView.nhn?blogId=silvury14&logNo=221175273560&parentCat
 
 ***
 ## 프로토콜/아토믹스왑/중계토큰 방식의 분산화 거래시스템 : 아래 링크로 분리해 기재.
+https://github.com/jjksp/CryptoCurrency/wiki/%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C-%EC%95%84%ED%86%A0%EB%AF%B9%EC%8A%A4%EC%99%91-%EC%A4%91%EA%B3%84%ED%86%A0%ED%81%B0-%EB%B0%A9%EC%8B%9D%EC%9D%98-%EB%B6%84%EC%82%B0%ED%99%94-%EA%B1%B0%EB%9E%98%EC%8B%9C%EC%8A%A4%ED%85%9C
 
 ***
 ## 기타
