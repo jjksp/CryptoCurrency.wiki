@@ -1,9 +1,11 @@
 [본 자료는 확정판이 아니며, 신규 정보와 오류가 확인되면 계속 추가/수정하고 있습니다]
 
 ## 코인의 분산거래망 / P2P직거래 시스템 / 분산화(혹은 탈중앙화) 거래소 / 아토믹 스왑 / DEX (Decentralized or Distributed Exchange)
+- 중앙화 거래소들의 문제를 벗어나기 위한 노력의 일환
 - 기존의 집중식 / 중앙화 거래소 문제점들
 https://steemit.com/kr/@comsamo/3mf89r
-- 중앙화 거래소들의 문제를 벗어나기 위한 노력의 일환
+- [알트산책] DEX시리즈 - (1) 어서와 탈 중앙화 거래소는 처음이지?
+https://steemit.com/coinkorea/@piljae/dex-1
 
 ## 링크 안내
 
@@ -114,6 +116,8 @@ https://ko.wikipedia.org/wiki/%EC%98%A4%EB%AF%B8%EC%84%B8%EA%B3%A0
 https://steemkr.com/kr-0xproject/@kr-0xproject/0x-project-and-and
 - 0X (ZRX) 코인! 탈중앙화 거래소의 표본
 http://dawnlight89.tistory.com/55
+- [알트산책] DEX시리즈 - (2) 0x(제로엑스) , 누구나 DEX를 만들 수 있어! (zrx 토큰)
+https://steemit.com/coinkorea/@piljae/dex-2-0x-dex-zrx
 
 ### 웨이브즈 Waves 
 - 개발자가 자신의 블록체인 토큰을 만들고 DEX를 통해 교환 가능.
