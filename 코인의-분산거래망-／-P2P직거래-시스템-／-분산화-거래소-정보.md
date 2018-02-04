@@ -4,6 +4,12 @@
 - 중앙화 거래소들의 문제를 벗어나기 위한 노력의 일환
 - 기존의 집중식 / 중앙화 거래소 문제점들
 https://steemit.com/kr/@comsamo/3mf89r
+- 탈중앙화 거래소(DEX)와 P2P 거래란?
+http://coinnews.tistory.com/15
+- 올해 가상화폐 거래소 트렌드 '분산화' (2018년도 1월 기사)
+http://www.fntimes.com/html/view.php?ud=201801072323508522dd55077bc2_18
+- 탈중앙화 거래소 시대로 ...
+https://steemit.com/coinkorea/@wishman/3wwpn9
 - [알트산책] DEX시리즈 - (1) 어서와 탈 중앙화 거래소는 처음이지?
 https://steemit.com/coinkorea/@piljae/dex-1
 
@@ -111,6 +117,7 @@ https://steemit.com/coinkorea/@hanee/fairx-ibm
 https://ko.wikipedia.org/wiki/%EC%98%A4%EB%AF%B8%EC%84%B8%EA%B3%A0
 
 ### 0x (ZRX)
+- GIT : https://github.com/0xProject
 - ERC20 토큰의 교환을 용이하게 하는 프로토콜.
 - 1:1 직거래로 이더리움 토큰들을 거래 할 수 있는 툴 공개.
 https://steemkr.com/kr-0xproject/@kr-0xproject/0x-project-and-and
@@ -197,15 +204,8 @@ https://steemit.com/olympuslabs/@jyp0184/olympus
 
 ***
 ## 기타
-- DEX (분산 형 EXCHANGE) 란 무엇입니까? (영문, 탈중앙화 거래의 장단점 기재)
-- 탈중앙화 거래소(DEX)와 P2P 거래란?
-http://coinnews.tistory.com/15
 - P2P 직거래 관련 4개 서비스 소개글 (영문)
 https://themerkle.com/top-4-peer-to-peer-bitcoin-trading-platforms/
-- 올해 가상화폐 거래소 트렌드 '분산화' (2018년도 1월 기사)
-http://www.fntimes.com/html/view.php?ud=201801072323508522dd55077bc2_18
-- 탈중앙화 거래소 시대로 ...
-https://steemit.com/coinkorea/@wishman/3wwpn9
 
 ## 코인 직거래 리스크 종류
 - 거래 불이행 가능성 ==> 에스크로 서비스 이용으로 해소.
