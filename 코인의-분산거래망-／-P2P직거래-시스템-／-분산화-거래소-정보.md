@@ -32,6 +32,8 @@ https://www.okex.com/
 http://cnews.getnews.co.kr/view.php?ud=20171101140148836742246731f3_16
 - 가상화폐 투자 가이드 [거래소 선택하기 2]
 https://steemkr.com/kr/@sanzo0622/2
+- OKEX 거래소 관련 정보입니다.
+https://coinpan.com/free/11766648
 
 ### 후오비 프로 Huobi Pro 
 - P2P 거래 플랫폼 : 홍콩
