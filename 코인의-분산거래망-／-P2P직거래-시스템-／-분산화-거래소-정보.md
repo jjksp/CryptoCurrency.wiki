@@ -26,7 +26,7 @@ https://t.me/joinchat/EDppuAzCHcOsyWXSMJs3fA
 
 ### 오케이엑스 OKEx
 - P2P 거래 플랫폼 : 홍콩
-https://www.okex.com/
+https://www.okex.com/c2c/trade/openTrade.do#btc
 - 2018년 2월 1일 기준, 세계 암호화폐 거래소 거래량 2위.
 - 中 후오비·OK코인, 암호화폐 합법거래수단 찾았다.
 http://cnews.getnews.co.kr/view.php?ud=20171101140148836742246731f3_16
@@ -50,7 +50,7 @@ https://www.kucoin.com/
 https://steemit.com/kr/@ddaradan/kucoin-kcs
 
 ### 게이트.아이오 https://gate.io/
-- Gate.io(게이트) 해외거래소 중 최초로 원화거래 지원 소식 : C2C(Customer to Custome) 방식에서 한화 지원.
+- Gate.io(게이트) 해외거래소 중 최초로 원화거래 지원 소식 : C2C(Customer to Customer) 방식에서 한화 지원.
 https://steemit.com/kr/@donekim/gate-io
 
 ### P2P코잉 P2PCoing
