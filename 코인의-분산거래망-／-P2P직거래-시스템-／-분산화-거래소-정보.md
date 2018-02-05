@@ -50,7 +50,7 @@ https://www.kucoin.com/
 https://steemit.com/kr/@ddaradan/kucoin-kcs
 
 ### 게이트.아이오 https://gate.io/
-- Gate.io(게이트) 해외거래소 중 최초로 원화거래 지원 소식
+- Gate.io(게이트) 해외거래소 중 최초로 원화거래 지원 소식 : C2C(Customer to Custome) 방식에서 한화 지원.
 https://steemit.com/kr/@donekim/gate-io
 
 ### P2P코잉 P2PCoing
