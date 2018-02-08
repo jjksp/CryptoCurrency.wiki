@@ -49,7 +49,9 @@ https://www.kucoin.com/
 - 쿠코인(Kucoin) 거래소와 KCS토큰
 https://steemit.com/kr/@ddaradan/kucoin-kcs
 
-### 게이트.아이오 https://gate.io/
+### 게이트.아이오 Gate.io
+- Gate
+https://gate.io/
 - Gate.io(게이트) 해외거래소 중 최초로 원화거래 지원 소식 : C2C(Customer to Customer) 방식에서 한화 지원.
 https://steemit.com/kr/@donekim/gate-io
 
@@ -57,7 +59,8 @@ https://steemit.com/kr/@donekim/gate-io
 - 한국발 P2P 거래 플랫폼
 http://p2pcoing.com/
 
-### 로컬비트코인즈 https://localbitcoins.com/
+### 로컬비트코인즈 LocalBitcoins
+- P2P 거래 중계 https://localbitcoins.com/
 - 로컬비트코인즈에는 에스크로(상호거래시 최소안전장치 : 어느 한 쪽이 거래실행 불성실시에 중간자가 롤백 가능) 기능이 있습니다. 혹시 이용하실 분은 초기에 소량으로 체크해 보시고(안전, 또 안전 확인차), 가능하면 신용가능한 상대방을 선택하는 것이 중요.
 - 로컬비트코인즈에서 한화 직거래인 링크 : 페이팔 등의 결제수단도 있는 것도 확인.
 https://localbitcoins.com/sell-bitcoins-online/krw/
@@ -67,29 +70,30 @@ http://bitcoinuserx.tistory.com/59
 http://www.cryptocoin.kr/entry/%EB%A1%9C%EC%BB%AC%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%EC%97%90%EC%84%9C-%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8-%EA%B5%AC%EC%9E%85%ED%95%98%EA%B8%B0-LocalBitcoinscom
 
 ### 오픈바자 OpenBazaar
+- 거래앱 다운로드 : 맥/윈도우즈/리눅스 지원
+https://www.openbazaar.org/download/
 - 탈중심화 거래 플랫폼 오픈바자, 비트코인캐시 지불 수단으로 추가
 http://kr.cointime.com/blockchain/11465.html
 
-### 코인탈 https://www.cointal.com/
+### 코인탈 Cointal
+- 페이팔로 상당수 거래 https://www.cointal.com/
 - 에스크로 (제 3자가 보유하고 있고 거래에 관련된 두 당사자에게 필요한 자금의 지불을 규제하는 재정 약정) + 피드백 시스템 (평가를 위해).
-- 모든 cryptocurrencies에 대한 입금 또는 인출 한도가 없습니다.
+- 모든 cryptocurrencies에 대한 입금 또는 인출 한도가 없음
 - BitGo Instant가 제공하는 다중 보안 Wallet (온 - 체인, 참가자 사이의 확인 및 인스턴트 트랜잭션을 허용).
-- 다양한 지원 플랫폼 (라이브 채팅, 전화 번호, 지원 티켓).
-- 제휴 프로그램 (사용자는 추천에 의해 만들어진 각 거래마다 백분율을 얻습니다.)
+- 다양한 지원 플랫폼 (라이브 채팅, 전화 번호, 지원 티켓)
 - 2단계 인증 시스템을 필수로 만드는 해킹 방지 플랫폼 (DDoS, 피싱, 해킹 및 사기 방지 등)
-- 모바일 전용앱 
-- 페이팔로 상당수 거래
+- 모바일 전용앱
 
-### https://www.bitquick.co
 
-- P2P형 거래소. 에스크로 지원.
+### 비트퀵 BitQuick
+- P2P형 거래소. 에스크로 지원. https://www.bitquick.co
 - http://bitcoinuserx.tistory.com/37 [경제적 자유를 위한 순항일지]
 
-### https://cancoin.co/
-- P2P형 거래소
+### 캔코인 CanCoin
+- P2P형 거래소 https://cancoin.co/
 
-### https://changelly.com/
-- 봇거래에 의한 코인 환전소
+### 체인질리 Changelly
+- 봇거래에 의한 코인 환전소 https://changelly.com/
 - 가상화폐 환전소 체인질리 Changelly 신용카드 코인구매 가능
 http://www.cryptocoin.kr/entry/%EA%B0%80%EC%83%81%ED%99%94%ED%8F%90-%ED%99%98%EC%A0%84%EC%86%8C-%EC%B2%B4%EC%9D%B8%EC%A7%88%EB%A6%AC-Changelly-%EC%8B%A0%EC%9A%A9%EC%B9%B4%EB%93%9C-%EC%BD%94%EC%9D%B8%EA%B5%AC%EB%A7%A4-%EA%B0%80%EB%8A%A5
 - 체인질리로 비트코인(BTC)을 리플(XRP)로 교환 & 보유 이유
