@@ -25,7 +25,7 @@ https://t.me/joinchat/EDppuAzCHcOsyWXSMJs3fA
 ## P대P 직거래 중계 방식의 거래소 (완전한 탈중앙화 거래소는 아님)
 
 ### 오케이엑스 OKEx
-- P2P 거래 플랫폼 : 홍콩
+- C2C 거래 플랫폼도 존재 : 홍콩
 https://www.okex.com/c2c/trade/openTrade.do#btc
 - 2018년 2월 1일 기준, 세계 암호화폐 거래소 거래량 2위.
 - 中 후오비·OK코인, 암호화폐 합법거래수단 찾았다.
@@ -36,7 +36,7 @@ https://steemkr.com/kr/@sanzo0622/2
 https://coinpan.com/free/11766648
 
 ### 후오비 프로 Huobi Pro 
-- P2P 거래 플랫폼 : 홍콩
+- C2C 거래 플랫폼도 존재 : 홍콩
 https://www.huobi.pro/ko-kr/
 - 가상화폐 거래소 폐쇄한 중국에서 벌어진 일 (서버는 아프리카 세이셀 공화국 소재)
 http://www.newspim.com/news/view/20180116000146
@@ -48,6 +48,14 @@ https://steemit.com/kr-newbie/@yespainnogain/huobi-pro
 https://www.kucoin.com/
 - 쿠코인(Kucoin) 거래소와 KCS토큰
 https://steemit.com/kr/@ddaradan/kucoin-kcs
+
+### https://www.coincola.com/
+- 직거래 방식
+
+### https://bitcoinworld.com/
+- 직거래 방식
+
+### https://paxful.com/
 
 ### 게이트.아이오 Gate.io
 - Gate
