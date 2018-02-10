@@ -56,6 +56,7 @@ https://steemit.com/kr/@ddaradan/kucoin-kcs
 - 직거래 방식
 
 ### https://paxful.com/
+- 법정화폐 거래시 가장 선호되는 결제 방식은 알리페이.
 
 ### 게이트.아이오 Gate.io
 - Gate
