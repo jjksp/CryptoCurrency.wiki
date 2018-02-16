@@ -18,7 +18,7 @@ https://www.the4thwave.co.kr/index.php/2018/02/16/clm0216/
 ## 링크 안내
 
 ### 본 페이지의 숏링크 
-https://goo.gl/2NPeMa
+https://goo.gl/VLiMGz
 
 ### 본 페이지와 관련된 대화방 (텔레그램 설치가 필요)
 https://t.me/joinchat/EDppuAzCHcOsyWXSMJs3fA
