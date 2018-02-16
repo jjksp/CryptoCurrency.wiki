@@ -1,6 +1,6 @@
 [본 자료는 확정판이 아니며, 신규 정보와 오류가 확인되면 계속 추가/수정하고 있습니다]
 
-## 암호화폐를 위한 탈중앙화 거래망 ／ P2P or C2C 직거래 시스템 / 분산형(분산화 혹은 탈중앙화) 거래소 / 아토믹 스왑 (Atomic Swap) / DEX (Decentralized or Distributed Exchange)
+## 암호화폐를 위한 탈중앙화 거래망 / P2P or C2C 직거래 시스템 / 분산형(분산화 혹은 탈중앙화) 거래소 / 아토믹 스왑 (Atomic Swap) / DEX (Decentralized or Distributed Exchange)
 - 중앙화 거래소들의 문제를 벗어나기 위한 노력의 일환
 - 기존의 집중식 / 중앙화 거래소 문제점들
 https://steemit.com/kr/@comsamo/3mf89r
