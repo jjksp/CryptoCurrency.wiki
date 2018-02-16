@@ -38,7 +38,7 @@ https://steemkr.com/kr/@sanzo0622/2
 https://coinpan.com/free/11766648
 
 ### 후오비 프로 Huobi Pro 
-- C2C 거래 플랫폼도 존재 : 홍콩
+- C2C 거래 플랫폼도 존재 : 홍콩 (중국 위안화 거래가 주류)
 https://www.huobi.pro/ko-kr/
 - 가상화폐 거래소 폐쇄한 중국에서 벌어진 일 (서버는 아프리카 세이셀 공화국 소재)
 http://www.newspim.com/news/view/20180116000146
@@ -46,13 +46,14 @@ http://www.newspim.com/news/view/20180116000146
 https://steemit.com/kr-newbie/@yespainnogain/huobi-pro
 
 ### 쿠코인 KuCoin 
-- P2P 거래 플랫폼 : 홍콩
+- P2P 거래 플랫폼 : 홍콩 (중국 위안화 거래가 주류)
 https://www.kucoin.com/
 - 쿠코인(Kucoin) 거래소와 KCS토큰
 https://steemit.com/kr/@ddaradan/kucoin-kcs
 
 ### https://www.coincola.com/
 - 직거래 방식
+- 홍콩 (중국 위안화 거래가 주류)
 
 ### https://bitcoinworld.com/
 - 직거래 방식
