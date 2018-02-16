@@ -12,6 +12,8 @@ http://www.fntimes.com/html/view.php?ud=201801072323508522dd55077bc2_18
 https://steemit.com/coinkorea/@wishman/3wwpn9
 - [알트산책] DEX시리즈 - (1) 어서와 탈 중앙화 거래소는 처음이지?
 https://steemit.com/coinkorea/@piljae/dex-1
+- 분산형 거래소(Dex)에 관심을 가져야 하는 이유 | The4thWave
+https://www.the4thwave.co.kr/index.php/2018/02/16/clm0216/
 
 ## 링크 안내
 
