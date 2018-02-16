@@ -26,6 +26,15 @@ https://t.me/joinchat/EDppuAzCHcOsyWXSMJs3fA
 ***
 ## P대P 직거래 중계 방식의 거래소 (완전한 탈중앙화 거래소는 아님)
 
+### 코인탈 (Cointal) https://www.cointal.com/
+- 페이팔로 상당수 거래 https://www.cointal.com/offer
+- 에스크로 (제 3자가 보유하고 있고 거래에 관련된 두 당사자에게 필요한 자금의 지불을 규제하는 재정 약정) + 피드백 시스템 (평가를 위해).
+- 모든 cryptocurrencies에 대한 입금 또는 인출 한도가 없음
+- BitGo Instant가 제공하는 다중 보안 Wallet (온 - 체인, 참가자 사이의 확인 및 인스턴트 트랜잭션을 허용).
+- 다양한 지원 플랫폼 (라이브 채팅, 전화 번호, 지원 티켓)
+- 2단계 인증 시스템을 필수로 만드는 해킹 방지 플랫폼 (DDoS, 피싱, 해킹 및 사기 방지 등)
+- 모바일 전용앱
+
 ### P2P코잉 P2PCoing
 - 한국발 P2P 거래 플랫폼
 http://p2pcoing.com/
@@ -80,15 +89,6 @@ https://steemit.com/kr/@ddaradan/kucoin-kcs
 https://gate.io/
 - Gate.io(게이트) 해외거래소 중 최초로 원화거래 지원 소식 : C2C(Customer to Customer) 방식에서 한화 지원.
 https://steemit.com/kr/@donekim/gate-io
-
-### 코인탈 Cointal
-- 페이팔로 상당수 거래 https://www.cointal.com/
-- 에스크로 (제 3자가 보유하고 있고 거래에 관련된 두 당사자에게 필요한 자금의 지불을 규제하는 재정 약정) + 피드백 시스템 (평가를 위해).
-- 모든 cryptocurrencies에 대한 입금 또는 인출 한도가 없음
-- BitGo Instant가 제공하는 다중 보안 Wallet (온 - 체인, 참가자 사이의 확인 및 인스턴트 트랜잭션을 허용).
-- 다양한 지원 플랫폼 (라이브 채팅, 전화 번호, 지원 티켓)
-- 2단계 인증 시스템을 필수로 만드는 해킹 방지 플랫폼 (DDoS, 피싱, 해킹 및 사기 방지 등)
-- 모바일 전용앱
 
 ### 비트퀵 BitQuick
 - P2P형 거래소. 에스크로 지원. https://www.bitquick.co
