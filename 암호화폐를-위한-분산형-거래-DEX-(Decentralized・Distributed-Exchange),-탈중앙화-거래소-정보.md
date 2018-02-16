@@ -26,6 +26,10 @@ https://t.me/joinchat/EDppuAzCHcOsyWXSMJs3fA
 ***
 ## P대P 직거래 중계 방식의 거래소 (완전한 탈중앙화 거래소는 아님)
 
+### P2P코잉 P2PCoing
+- 한국발 P2P 거래 플랫폼
+http://p2pcoing.com/
+
 ### 오케이엑스 OKEx
 - C2C 거래 플랫폼도 존재 : 홍콩
 https://www.okex.com/c2c/trade/openTrade.do#btc
@@ -66,10 +70,6 @@ https://steemit.com/kr/@ddaradan/kucoin-kcs
 https://gate.io/
 - Gate.io(게이트) 해외거래소 중 최초로 원화거래 지원 소식 : C2C(Customer to Customer) 방식에서 한화 지원.
 https://steemit.com/kr/@donekim/gate-io
-
-### P2P코잉 P2PCoing
-- 한국발 P2P 거래 플랫폼
-http://p2pcoing.com/
 
 ### 로컬비트코인즈 LocalBitcoins
 - P2P 거래 중계 https://localbitcoins.com/
