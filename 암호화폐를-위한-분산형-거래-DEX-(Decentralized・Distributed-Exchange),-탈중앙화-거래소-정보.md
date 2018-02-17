@@ -1,6 +1,6 @@
 [본 자료는 확정판이 아니며, 신규 정보와 오류가 확인되면 계속 추가/수정하고 있습니다]
 
-## 암호화폐를 위한 탈중앙화 거래망 / P2P or C2C 직거래 시스템 / 분산형(분산화 혹은 탈중앙화) 거래소 / 아토믹 스왑 (Atomic Swap) / DEX (Decentralized or Distributed Exchange)
+## 암호화폐를 위한 탈중앙화 거래망 / P2P or C2C 직거래 시스템 / 분산형(분산화 혹은 탈중앙화) 거래소 / 아토믹 스왑 (Atomic Swap) / DEX (Decentralized or Distributed Exchange) / 암호화폐 대면거래 / 코인거래 중개
 - 중앙화 거래소들의 문제를 벗어나기 위한 노력의 일환
 - 기존의 집중식 / 중앙화 거래소 문제점들
 https://steemit.com/kr/@comsamo/3mf89r
@@ -14,6 +14,8 @@ https://steemit.com/coinkorea/@wishman/3wwpn9
 https://steemit.com/coinkorea/@piljae/dex-1
 - 분산형 거래소(Dex)에 관심을 가져야 하는 이유 | The4thWave
 https://www.the4thwave.co.kr/index.php/2018/02/16/clm0216/
+- 암호화폐 대면 거래 뜨나...중개 서비스 나와
+http://it.chosun.com/news/article.html?no=2846554
 
 ## 링크 안내
 
@@ -75,8 +77,8 @@ https://www.kucoin.com/
 https://steemit.com/kr/@ddaradan/kucoin-kcs
 
 ### https://www.coincola.com/
-- 직거래 방식
-- 홍콩 (중국 위안화 거래가 주류)
+- 직거래 방식 (중국 위안화 거래가 주류)
+- 홍콩에 법인을 둔 암호화폐 정보공유 사이트
 
 ### https://bitcoinworld.com/
 - 직거래 방식
