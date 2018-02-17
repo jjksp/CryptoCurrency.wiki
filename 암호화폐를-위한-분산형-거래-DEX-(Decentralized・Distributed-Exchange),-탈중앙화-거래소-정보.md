@@ -26,7 +26,7 @@ https://goo.gl/VLiMGz
 https://t.me/joinchat/EDppuAzCHcOsyWXSMJs3fA
 
 ***
-## P대P 직거래 중계 방식의 거래소 (완전한 탈중앙화 거래소는 아님)
+## P2P 직거래 중개 방식의 거래소 (완전한 탈중앙화 거래소는 아님)
 
 ### 코인탈 (Cointal) https://www.cointal.com/
 - 페이팔로 상당수 거래 https://www.cointal.com/offer
@@ -46,7 +46,7 @@ http://p2pcoing.com/
 http://goodbit.co.kr/goodbit/?mode=main
 
 ### 로컬비트코인즈 LocalBitcoins
-- P2P 거래 중계 https://localbitcoins.com/
+- P2P 거래 중개 https://localbitcoins.com/
 - 로컬비트코인즈에는 에스크로(상호거래시 최소안전장치 : 어느 한 쪽이 거래실행 불성실시에 중간자가 롤백 가능) 기능이 있습니다. 혹시 이용하실 분은 초기에 소량으로 체크해 보시고(안전, 또 안전 확인차), 가능하면 신용가능한 상대방을 선택하는 것이 중요.
 - 로컬비트코인즈에서 한화 직거래인 링크 : 페이팔 등의 결제수단도 있는 것도 확인.
 https://localbitcoins.com/sell-bitcoins-online/krw/
