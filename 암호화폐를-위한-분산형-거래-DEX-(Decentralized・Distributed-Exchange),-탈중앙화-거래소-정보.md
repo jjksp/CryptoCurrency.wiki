@@ -41,6 +41,10 @@ https://t.me/joinchat/EDppuAzCHcOsyWXSMJs3fA
 - 한국발 P2P 거래 플랫폼
 http://p2pcoing.com/
 
+### 굿비트 GoodBit
+- 2018년 3월 오픈
+http://goodbit.co.kr/goodbit/?mode=main
+
 ### 로컬비트코인즈 LocalBitcoins
 - P2P 거래 중계 https://localbitcoins.com/
 - 로컬비트코인즈에는 에스크로(상호거래시 최소안전장치 : 어느 한 쪽이 거래실행 불성실시에 중간자가 롤백 가능) 기능이 있습니다. 혹시 이용하실 분은 초기에 소량으로 체크해 보시고(안전, 또 안전 확인차), 가능하면 신용가능한 상대방을 선택하는 것이 중요.
