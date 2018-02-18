@@ -55,6 +55,35 @@ http://bitcoinuserx.tistory.com/59
 - 로컬비트코인에서 비트코인 매매하기.
 http://www.cryptocoin.kr/entry/%EB%A1%9C%EC%BB%AC%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%EC%97%90%EC%84%9C-%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8-%EA%B5%AC%EC%9E%85%ED%95%98%EA%B8%B0-LocalBitcoinscom
 
+
+### 체인질리 Changelly
+- 봇거래에 의한 코인 환전소 https://changelly.com/
+- 가상화폐 환전소 체인질리 Changelly 신용카드 코인구매 가능
+http://www.cryptocoin.kr/entry/%EA%B0%80%EC%83%81%ED%99%94%ED%8F%90-%ED%99%98%EC%A0%84%EC%86%8C-%EC%B2%B4%EC%9D%B8%EC%A7%88%EB%A6%AC-Changelly-%EC%8B%A0%EC%9A%A9%EC%B9%B4%EB%93%9C-%EC%BD%94%EC%9D%B8%EA%B5%AC%EB%A7%A4-%EA%B0%80%EB%8A%A5
+- 체인질리로 비트코인(BTC)을 리플(XRP)로 교환 & 보유 이유
+https://m.blog.naver.com/PostView.nhn?blogId=silvury&logNo=221166325662&targetKeyword=&targetRecommendationCode=1
+- 체인질리닷컴/Changelly.com 에 BCN을 팔아 보자.
+http://talkit.tistory.com/430
+- 암호화폐 해외구매 사이트 2곳 리뷰 - 체인질리 & 코인마마
+http://blog.naver.com/PostView.nhn?blogId=silvury14&logNo=221175273560&parentCategoryNo=&categoryNo=49&viewDate=&isShowPopularPosts=true&from=search
+
+
+### 게이트.아이오 Gate.io
+- Gate
+https://gate.io/
+- Gate.io(게이트) 해외거래소 중 최초로 원화거래 지원 소식 : C2C(Customer to Customer) 방식에서 한화 지원.
+https://steemit.com/kr/@donekim/gate-io
+
+### 비트퀵 BitQuick
+- P2P형 거래소. 에스크로 지원. https://www.bitquick.co
+- http://bitcoinuserx.tistory.com/37 [경제적 자유를 위한 순항일지]
+
+### 캔코인 CanCoin
+- P2P형 거래소 https://cancoin.co/
+
+### 비트파이넥스 Eosfinex (준비 중)
+- https://www.the4thwave.co.kr/index.php/2018/02/18/btc02182/
+
 ### 오케이엑스 OKEx
 - C2C 거래 플랫폼도 존재 : 홍콩
 https://www.okex.com/c2c/trade/openTrade.do#btc
@@ -89,30 +118,6 @@ https://steemit.com/kr/@ddaradan/kucoin-kcs
 
 ### https://paxful.com/
 - 법정화폐 거래시 가장 선호되는 결제 방식은 알리페이.
-
-### 게이트.아이오 Gate.io
-- Gate
-https://gate.io/
-- Gate.io(게이트) 해외거래소 중 최초로 원화거래 지원 소식 : C2C(Customer to Customer) 방식에서 한화 지원.
-https://steemit.com/kr/@donekim/gate-io
-
-### 비트퀵 BitQuick
-- P2P형 거래소. 에스크로 지원. https://www.bitquick.co
-- http://bitcoinuserx.tistory.com/37 [경제적 자유를 위한 순항일지]
-
-### 캔코인 CanCoin
-- P2P형 거래소 https://cancoin.co/
-
-### 체인질리 Changelly
-- 봇거래에 의한 코인 환전소 https://changelly.com/
-- 가상화폐 환전소 체인질리 Changelly 신용카드 코인구매 가능
-http://www.cryptocoin.kr/entry/%EA%B0%80%EC%83%81%ED%99%94%ED%8F%90-%ED%99%98%EC%A0%84%EC%86%8C-%EC%B2%B4%EC%9D%B8%EC%A7%88%EB%A6%AC-Changelly-%EC%8B%A0%EC%9A%A9%EC%B9%B4%EB%93%9C-%EC%BD%94%EC%9D%B8%EA%B5%AC%EB%A7%A4-%EA%B0%80%EB%8A%A5
-- 체인질리로 비트코인(BTC)을 리플(XRP)로 교환 & 보유 이유
-https://m.blog.naver.com/PostView.nhn?blogId=silvury&logNo=221166325662&targetKeyword=&targetRecommendationCode=1
-- 체인질리닷컴/Changelly.com 에 BCN을 팔아 보자.
-http://talkit.tistory.com/430
-- 암호화폐 해외구매 사이트 2곳 리뷰 - 체인질리 & 코인마마
-http://blog.naver.com/PostView.nhn?blogId=silvury14&logNo=221175273560&parentCategoryNo=&categoryNo=49&viewDate=&isShowPopularPosts=true&from=search
 
 ### 오픈바자 OpenBazaar
 - 상품 매매를 코인으로. https://www.openbazaar.org/
