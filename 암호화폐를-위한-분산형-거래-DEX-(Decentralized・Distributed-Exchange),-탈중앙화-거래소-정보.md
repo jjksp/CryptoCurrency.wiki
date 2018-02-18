@@ -55,7 +55,6 @@ http://bitcoinuserx.tistory.com/59
 - 로컬비트코인에서 비트코인 매매하기.
 http://www.cryptocoin.kr/entry/%EB%A1%9C%EC%BB%AC%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%EC%97%90%EC%84%9C-%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8-%EA%B5%AC%EC%9E%85%ED%95%98%EA%B8%B0-LocalBitcoinscom
 
-
 ### 체인질리 Changelly
 - 봇거래에 의한 코인 환전소 https://changelly.com/
 - 가상화폐 환전소 체인질리 Changelly 신용카드 코인구매 가능
@@ -66,7 +65,6 @@ https://m.blog.naver.com/PostView.nhn?blogId=silvury&logNo=221166325662&targetKe
 http://talkit.tistory.com/430
 - 암호화폐 해외구매 사이트 2곳 리뷰 - 체인질리 & 코인마마
 http://blog.naver.com/PostView.nhn?blogId=silvury14&logNo=221175273560&parentCategoryNo=&categoryNo=49&viewDate=&isShowPopularPosts=true&from=search
-
 
 ### 게이트.아이오 Gate.io
 - Gate
@@ -82,7 +80,8 @@ https://steemit.com/kr/@donekim/gate-io
 - P2P형 거래소 https://cancoin.co/
 
 ### 비트파이넥스 Eosfinex (준비 중)
-- https://www.the4thwave.co.kr/index.php/2018/02/18/btc02182/
+- Eos.io 플랫폼에 기반한 탈중앙화 암호화폐 거래 플랫폼 Eosfinex의 출시 계획 (2018년 2월)
+https://www.the4thwave.co.kr/index.php/2018/02/18/btc02182/
 
 ### 오케이엑스 OKEx
 - C2C 거래 플랫폼도 존재 : 홍콩
