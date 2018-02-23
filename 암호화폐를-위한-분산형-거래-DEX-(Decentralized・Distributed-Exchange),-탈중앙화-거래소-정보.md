@@ -43,11 +43,13 @@ https://t.me/joinchat/EDppuAzCHcOsyWXSMJs3fA
 - 한국발 P2P 거래 플랫폼
 http://p2pcoing.com/
 
-### 굿비트 GoodBit
+### 굿비트 GoodBit  
 - 2018년 3월 오픈
 http://goodbit.co.kr/goodbit/?mode=main
 - 에스크로 형식처럼 중간에 양측의 거래를 관리하는 서비스.
 - 서버 분산처리, 키보드 보안, 콜드 스토리지, 망분리, 방화벽의 다양한 보안 기능을 탑재.
+- 인투윈소프트, P2P 가상화폐 블록체인 플랫폼 솔루션 출시.
+https://www.msn.com/ko-kr/news/techandscience/%EC%9D%B8%ED%88%AC%EC%9C%88%EC%86%8C%ED%94%84%ED%8A%B8-p2p-%EA%B0%80%EC%83%81%ED%99%94%ED%8F%90-%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8-%ED%94%8C%EB%9E%AB%ED%8F%BC-%EC%86%94%EB%A3%A8%EC%85%98-%EC%B6%9C%EC%8B%9C/ar-BBHNR8I
 
 ### 로컬비트코인즈 LocalBitcoins
 - P2P 거래 중개 https://localbitcoins.com/
