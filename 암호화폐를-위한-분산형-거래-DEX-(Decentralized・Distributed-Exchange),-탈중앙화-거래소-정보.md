@@ -46,6 +46,8 @@ http://p2pcoing.com/
 ### 굿비트 GoodBit
 - 2018년 3월 오픈
 http://goodbit.co.kr/goodbit/?mode=main
+- 에스크로 형식처럼 중간에 양측의 거래를 관리하는 서비스.
+- 서버 분산처리, 키보드 보안, 콜드 스토리지, 망분리, 방화벽의 다양한 보안 기능을 탑재.
 
 ### 로컬비트코인즈 LocalBitcoins
 - P2P 거래 중개 https://localbitcoins.com/
