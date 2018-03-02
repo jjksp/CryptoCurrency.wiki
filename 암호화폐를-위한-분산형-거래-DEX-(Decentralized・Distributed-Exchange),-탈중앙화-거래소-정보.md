@@ -38,6 +38,8 @@ https://t.me/joinchat/EDppuAzCHcOsyWXSMJs3fA
 - 다양한 지원 플랫폼 (라이브 채팅, 전화 번호, 지원 티켓)
 - 2단계 인증 시스템을 필수로 만드는 해킹 방지 플랫폼 (DDoS, 피싱, 해킹 및 사기 방지 등)
 - 모바일 전용앱
+- 코인탈 이용기 (일본어)
+http://coiner-blog.com/exchange/cointal
 
 ### P2P코잉 P2PCoing
 - 한국발 P2P 거래 플랫폼
