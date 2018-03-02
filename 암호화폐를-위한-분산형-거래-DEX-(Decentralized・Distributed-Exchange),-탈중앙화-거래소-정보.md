@@ -126,6 +126,10 @@ https://steemit.com/kr/@ddaradan/kucoin-kcs
 ### https://paxful.com/
 - 법정화폐 거래시 가장 선호되는 결제 방식은 알리페이.
 
+### Bitkoin.Africa
+- 아프리카 나이지리아 기반.
+https://coinnews.jp/articles/191
+
 ### 오픈바자 OpenBazaar
 - 상품 매매를 코인으로. https://www.openbazaar.org/
 - 거래앱 다운로드 : 맥/윈도우즈/리눅스 지원
