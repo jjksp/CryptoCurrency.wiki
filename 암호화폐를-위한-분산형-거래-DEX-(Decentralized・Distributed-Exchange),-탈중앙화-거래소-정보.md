@@ -102,9 +102,11 @@ https://steemkr.com/kr/@sanzo0622/2
 - OKEX 거래소 관련 정보입니다.
 https://coinpan.com/free/11766648
 
-### 후오비 프로 Huobi Pro 
+### 후오비 프로 Huobi Pro / HADAX
 - C2C 거래 플랫폼도 존재 : 홍콩 (중국 위안화 거래가 주류)
 https://www.huobi.pro/ko-kr/
+- '하닥스(HADAX)', 2월 'Huobi Pro'가 새로 출범시킨 탈중앙화 암호화폐 거래소
+http://kr.cointime.com/blockchain/11899.html
 - 가상화폐 거래소 폐쇄한 중국에서 벌어진 일 (서버는 아프리카 세이셀 공화국 소재)
 http://www.newspim.com/news/view/20180116000146
 - 후오비 프로(Huobi pro) 가입절차부터 개인적인 평입니다.
