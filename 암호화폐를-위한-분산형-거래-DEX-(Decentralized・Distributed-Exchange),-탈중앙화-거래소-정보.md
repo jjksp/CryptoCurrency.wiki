@@ -2,10 +2,12 @@
 
 ## 암호화폐를 위한 탈중앙화 거래망 / P2P or C2C 직거래 시스템 / 분산형(분산화 혹은 탈중앙화) 거래소 / 아토믹 스왑 (Atomic Swap) / DEX (Decentralized or Distributed Exchange) / 암호화폐 대면거래 / 코인거래 중개
 - 중앙화 거래소들의 문제를 벗어나기 위한 노력의 일환
-- 분산화 거래소의 시대이 올까? (슬라이드식 자료)
-https://www.blockchainhub.kr/bbs/board.php?bo_table=news&wr_id=1779
+- 버블만큼 무서운 해킹, 암호화폐 거래소의 그늘
+http://www.edaily.co.kr/news/news_detail.asp?newsId=01279206619142008&mediaCodeNo=257
 - 기존의 집중식 / 중앙화 거래소 문제점들
 https://steemit.com/kr/@comsamo/3mf89r
+- 분산화 거래소의 시대이 올까? (슬라이드식 자료)
+https://www.blockchainhub.kr/bbs/board.php?bo_table=news&wr_id=1779
 - 탈중앙화 거래소(DEX)와 P2P 거래란?
 http://coinnews.tistory.com/15
 - 올해 가상화폐 거래소 트렌드 '분산화' (2018년도 1월 기사)
