@@ -76,6 +76,8 @@ https://m.blog.naver.com/PostView.nhn?blogId=silvury&logNo=221166325662&targetKe
 http://talkit.tistory.com/430
 - 암호화폐 해외구매 사이트 2곳 리뷰 - 체인질리 & 코인마마
 http://blog.naver.com/PostView.nhn?blogId=silvury14&logNo=221175273560&parentCategoryNo=&categoryNo=49&viewDate=&isShowPopularPosts=true&from=search
+- Changelly는 MinerGate가 주도
+https://www.bytecoin.party/what-is-changelly/
 
 ### 게이트.아이오 Gate.io
 - Gate
