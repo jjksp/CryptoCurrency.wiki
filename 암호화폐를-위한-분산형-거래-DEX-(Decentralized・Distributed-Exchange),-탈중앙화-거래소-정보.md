@@ -47,6 +47,10 @@ http://coiner-blog.com/exchange/cointal
 - 한국발 P2P 거래 플랫폼
 http://p2pcoing.com/
 
+### 코인네스트 C2C
+- 코인네스트, BTC 마켓 오픈...대규모 이벤트 실시 예정
+http://kr.cointime.com/blockchain/12102.html
+
 ### 굿비트 GoodBit  
 - 2018년 3월 오픈
 http://goodbit.co.kr/goodbit/?mode=main
