@@ -24,7 +24,7 @@ http://it.chosun.com/news/article.html?no=2846554
 ## 링크 안내
 
 ### 본 페이지의 숏링크 
-https://goo.gl/VLiMGz
+https://bit.ly/2EFpdIA
 
 ### 본 페이지와 관련된 대화방 (텔레그램 설치가 필요)
 https://t.me/joinchat/EDppuAzCHcOsyWXSMJs3fA
