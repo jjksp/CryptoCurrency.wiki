@@ -73,6 +73,8 @@ https://localbitcoins.com/sell-bitcoins-online/krw/
 http://bitcoinuserx.tistory.com/59
 - 로컬비트코인에서 비트코인 매매하기.
 http://www.cryptocoin.kr/entry/%EB%A1%9C%EC%BB%AC%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%EC%97%90%EC%84%9C-%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8-%EA%B5%AC%EC%9E%85%ED%95%98%EA%B8%B0-LocalBitcoinscom
+- 캐나다, 비트코인 OTC '활활'…다음은 인도?
+https://www.blockmedia.co.kr/news/article_view/?gCode=AB100&idx=1043&page=2
 
 ### 체인질리 Changelly
 - 봇거래에 의한 코인 환전소 https://changelly.com/
