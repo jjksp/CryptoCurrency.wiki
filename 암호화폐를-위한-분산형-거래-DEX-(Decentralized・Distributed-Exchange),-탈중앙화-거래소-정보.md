@@ -63,6 +63,11 @@ http://goodbit.co.kr/goodbit/?mode=main
 - 인투윈소프트, P2P 가상화폐 블록체인 플랫폼 솔루션 출시.
 https://www.msn.com/ko-kr/news/techandscience/%EC%9D%B8%ED%88%AC%EC%9C%88%EC%86%8C%ED%94%84%ED%8A%B8-p2p-%EA%B0%80%EC%83%81%ED%99%94%ED%8F%90-%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8-%ED%94%8C%EB%9E%AB%ED%8F%BC-%EC%86%94%EB%A3%A8%EC%85%98-%EC%B6%9C%EC%8B%9C/ar-BBHNR8I
 
+### 올비트 AllBit
+- 2018년 5월 오픈
+- '업비트' 운영사 두나무, 분산형 거래소 '올비트' 투자
+https://www.blockchainhub.kr/bbs/board.php?bo_table=news&wr_id=3736
+
 ### 로컬비트코인즈 LocalBitcoins
 - P2P 거래 중개 https://localbitcoins.com/
 - 로컬비트코인즈에는 에스크로(상호거래시 최소안전장치 : 어느 한 쪽이 거래실행 불성실시에 중간자가 롤백 가능) 기능이 있음. 혹시 이용하실 분은 초기에 소량으로 체크해 보시고(안전, 또 안전 확인차), 가능하면 신용가능한 상대방을 선택하는 것이 중요.
