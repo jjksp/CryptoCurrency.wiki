@@ -71,7 +71,9 @@ https://www.blockchainhub.kr/bbs/board.php?bo_table=news&wr_id=3736
 ### 로컬비트코인즈 LocalBitcoins
 - P2P 거래 중개 https://localbitcoins.com/
 - 로컬비트코인즈에는 에스크로(상호거래시 최소안전장치 : 어느 한 쪽이 거래실행 불성실시에 중간자가 롤백 가능) 기능이 있음. 혹시 이용하실 분은 초기에 소량으로 체크해 보시고(안전, 또 안전 확인차), 가능하면 신용가능한 상대방을 선택하는 것이 중요.
-- 거래는 비공개이며 거래시 개인정보가 불필요.
+- 거래는 비공개이며 거래시 개인정보가 불필요. (그러나 개인 신분확인의 가능성이 대두됨)
+- 비트코인 거래 플랫폼, 개인 신분확인 논란
+https://blockinpress.com/archives/4624
 - 로컬비트코인즈에서 한화 직거래인 링크 : 페이팔 등의 결제수단도 있는 것도 확인.
 https://localbitcoins.com/sell-bitcoins-online/krw/
 - 전세계 어디서든 비트코인을 살 수 있는 플랫폼을 공개합니다.
@@ -80,6 +82,7 @@ http://bitcoinuserx.tistory.com/59
 http://www.cryptocoin.kr/entry/%EB%A1%9C%EC%BB%AC%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%EC%97%90%EC%84%9C-%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8-%EA%B5%AC%EC%9E%85%ED%95%98%EA%B8%B0-LocalBitcoinscom
 - 캐나다, 비트코인 OTC '활활'…다음은 인도?
 https://www.blockmedia.co.kr/news/article_view/?gCode=AB100&idx=1043&page=2
+
 
 ### 체인질리 Changelly
 - 봇거래에 의한 코인 환전소 https://changelly.com/
