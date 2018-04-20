@@ -67,6 +67,8 @@ https://www.msn.com/ko-kr/news/techandscience/%EC%9D%B8%ED%88%AC%EC%9C%88%EC%86%
 - 2018년 5월 오픈
 - '업비트' 운영사 두나무, 분산형 거래소 '올비트' 투자
 https://www.blockchainhub.kr/bbs/board.php?bo_table=news&wr_id=3736
+- '업비트 다음은 올비트' 두나무의 탈중앙화 거래소 성공할까
+http://www.decenter.kr/NewsView/1RYAZDUUWB
 
 ### 로컬비트코인즈 LocalBitcoins
 - P2P 거래 중개 https://localbitcoins.com/
