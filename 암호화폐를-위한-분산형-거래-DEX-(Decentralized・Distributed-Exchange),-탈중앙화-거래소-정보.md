@@ -136,6 +136,8 @@ http://kr.cointime.com/blockchain/11899.html
 http://www.newspim.com/news/view/20180116000146
 - 후오비 프로(Huobi pro) 가입절차부터 개인적인 평입니다.
 https://steemit.com/kr-newbie/@yespainnogain/huobi-pro
+- 중국발 거래소의 새 얼굴 (1) 후오비, 후오비프로, HADAX
+http://kr.cointime.com/blockchain/11899.html
 
 ### 쿠코인 KuCoin 
 - P2P 거래 플랫폼 : 홍콩 (중국 위안화 거래가 주류)
