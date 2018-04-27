@@ -20,6 +20,8 @@ https://steemit.com/coinkorea/@piljae/dex-1
 https://www.the4thwave.co.kr/index.php/2018/02/16/clm0216/
 - 암호화폐 대면 거래 뜨나...중개 서비스 나와
 http://it.chosun.com/news/article.html?no=2846554
+- 비트코인의 선두자가 말하는 ‘암호화폐가 해결해야 할 세가지 핵심 과제’
+https://blockinpress.com/archives/4964
 
 ## 링크 안내
 
