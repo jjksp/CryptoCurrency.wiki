@@ -32,7 +32,7 @@ https://bit.ly/2EFpdIA
 https://t.me/joinchat/EDppuAzCHcOsyWXSMJs3fA
 
 ***
-## P2P 직거래 중개 방식의 거래소 (완전한 탈중앙화 거래소는 아님)
+## P2P 직거래 중개 방식의 거래소 (완전한 탈중앙화 거래방식은 아님)
 
 ### 코인탈 (Cointal) https://www.cointal.com/
 - 페이팔로 상당수 거래 https://www.cointal.com/offer
