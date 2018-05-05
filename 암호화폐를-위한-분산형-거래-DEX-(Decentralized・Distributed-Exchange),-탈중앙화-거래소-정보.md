@@ -106,6 +106,7 @@ https://www.bytecoin.party/what-is-changelly/
 https://gate.io/
 - Gate.io(게이트) 해외거래소 중 최초로 원화거래 지원 소식 : C2C(Customer to Customer) 방식에서 한화 지원.
 https://steemit.com/kr/@donekim/gate-io
+- 2018년 5월중에 한국 서비스를 시작하는 중국계 암호화폐 거래소. 회원끼리의 코인간 거래(C2C) 가능.
 
 ### 비트퀵 BitQuick
 - P2P형 거래소. 에스크로 지원. https://www.bitquick.co
