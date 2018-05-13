@@ -74,8 +74,10 @@ https://www.blockchainhub.kr/bbs/board.php?bo_table=news&wr_id=3736
 - '업비트 다음은 올비트' 두나무의 탈중앙화 거래소 성공할까
 http://www.decenter.kr/NewsView/1RYAZDUUWB
 
-### 코인 프리마켓
+### 코인 프리마켓 https://www.coinfreemarket.com
 - 가상화폐 장외거래 사이트 '코인프리마켓' 개설
+http://www.seoulfn.com/news/articleView.html?idxno=301289
+- 지원 암호화폐 종류 등
 https://www.coinfreemarket.com/productList.php?sType=S&cType=BTC
 
 ### 로컬비트코인즈 LocalBitcoins
