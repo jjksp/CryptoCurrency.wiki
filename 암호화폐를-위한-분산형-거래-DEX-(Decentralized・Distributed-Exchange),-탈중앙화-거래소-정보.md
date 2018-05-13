@@ -74,6 +74,10 @@ https://www.blockchainhub.kr/bbs/board.php?bo_table=news&wr_id=3736
 - '업비트 다음은 올비트' 두나무의 탈중앙화 거래소 성공할까
 http://www.decenter.kr/NewsView/1RYAZDUUWB
 
+### 코인 프리마켓
+- 가상화폐 장외거래 사이트 '코인프리마켓' 개설
+https://www.coinfreemarket.com/productList.php?sType=S&cType=BTC
+
 ### 로컬비트코인즈 LocalBitcoins
 - P2P 거래 중개 https://localbitcoins.com/
 - 로컬비트코인즈에는 에스크로(상호거래시 최소안전장치 : 어느 한 쪽이 거래실행 불성실시에 중간자가 롤백 가능) 기능이 있음. 혹시 이용하실 분은 초기에 소량으로 체크해 보시고(안전, 또 안전 확인차), 가능하면 신용가능한 상대방을 선택하는 것이 중요.
