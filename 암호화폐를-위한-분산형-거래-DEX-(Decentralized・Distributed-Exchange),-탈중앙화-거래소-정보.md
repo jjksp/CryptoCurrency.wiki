@@ -59,9 +59,8 @@ https://www.coindeskkorea.com/%EB%8C%80%ED%91%9C-%EA%B5%AC%EC%86%8D%EB%90%9C-%EC
 - 키스톤랩, 해킹 위험으로부터 안전한 암호화폐 거래소 '케이덱스(KDEX)' 출범
 http://kr.cointime.com/blockchain/12122.html
 
-### 굿비트 GoodBit  
+### 굿비트 GoodBit  http://goodbit.co.kr/
 - 2018년 3월 오픈
-http://goodbit.co.kr/goodbit/?mode=main
 - 에스크로 형식처럼 중간에 양측의 거래를 관리하는 서비스.
 - 서버 분산처리, 키보드 보안, 콜드 스토리지, 망분리, 방화벽의 다양한 보안 기능을 탑재.
 - 인투윈소프트, P2P 가상화폐 블록체인 플랫폼 솔루션 출시.
