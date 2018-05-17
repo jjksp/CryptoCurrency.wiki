@@ -34,17 +34,6 @@ https://t.me/joinchat/EDppuAzCHcOsyWXSMJs3fA
 ***
 ## P2P 직거래 중개 방식의 거래소 (완전한 탈중앙화 거래방식은 아님)
 
-### 코인탈 (Cointal) https://www.cointal.com/
-- 페이팔로 상당수 거래 https://www.cointal.com/offer
-- 에스크로 (제 3자가 보유하고 있고 거래에 관련된 두 당사자에게 필요한 자금의 지불을 규제하는 재정 약정) + 피드백 시스템 (평가를 위해).
-- 모든 cryptocurrencies에 대한 입금 또는 인출 한도가 없음
-- BitGo Instant가 제공하는 다중 보안 Wallet (온 - 체인, 참가자 사이의 확인 및 인스턴트 트랜잭션을 허용).
-- 다양한 지원 플랫폼 (라이브 채팅, 전화 번호, 지원 티켓)
-- 2단계 인증 시스템을 필수로 만드는 해킹 방지 플랫폼 (DDoS, 피싱, 해킹 및 사기 방지 등)
-- 모바일 전용앱
-- 코인탈 이용후기 (일본어)
-http://coiner-blog.com/exchange/cointal
-
 ### P2P코잉 P2PCoing
 - 한국발 P2P 거래 플랫폼
 http://p2pcoing.com/
@@ -83,6 +72,19 @@ https://www.coinfreemarket.com/productList.php?sType=S&cType=BTC
 - 에스크로 방식으로 암화 직거래 보조.
 - 국내 최초(?) P2P 코인 거래시스템 ‘에딧’ 출시
 http://www.thecoins.kr/news/articleView.html?idxno=268&utm_source=dable
+
+***
+
+### 코인탈 (Cointal) https://www.cointal.com/
+- 페이팔로 상당수 거래 https://www.cointal.com/offer
+- 에스크로 (제 3자가 보유하고 있고 거래에 관련된 두 당사자에게 필요한 자금의 지불을 규제하는 재정 약정) + 피드백 시스템 (평가를 위해).
+- 모든 cryptocurrencies에 대한 입금 또는 인출 한도가 없음
+- BitGo Instant가 제공하는 다중 보안 Wallet (온 - 체인, 참가자 사이의 확인 및 인스턴트 트랜잭션을 허용).
+- 다양한 지원 플랫폼 (라이브 채팅, 전화 번호, 지원 티켓)
+- 2단계 인증 시스템을 필수로 만드는 해킹 방지 플랫폼 (DDoS, 피싱, 해킹 및 사기 방지 등)
+- 모바일 전용앱
+- 코인탈 이용후기 (일본어)
+http://coiner-blog.com/exchange/cointal
 
 ### 로컬비트코인즈 LocalBitcoins
 - P2P 거래 중개 https://localbitcoins.com/
