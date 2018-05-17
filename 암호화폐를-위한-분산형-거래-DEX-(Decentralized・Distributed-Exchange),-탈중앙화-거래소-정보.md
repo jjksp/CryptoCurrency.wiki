@@ -176,13 +176,14 @@ https://steemit.com/kr/@ddaradan/kucoin-kcs
 - 아프리카 나이지리아 기반.
 https://coinnews.jp/articles/191
 
-### 오픈바자 OpenBazaar
-- 상품 매매를 코인으로. https://www.openbazaar.org/
+### 오픈바자 OpenBazaar https://www.openbazaar.org/
+- 오래된 암호화폐 쇼핑몰. 상품 매매를 여러 코인으로 가능.
 - 거래앱 다운로드 : 맥/윈도우즈/리눅스 지원
 https://www.openbazaar.org/download/
 - 탈중심화 거래 플랫폼 오픈바자, 비트코인캐시 지불 수단으로 추가
 http://kr.cointime.com/blockchain/11465.html
-
+- 비트코인 쇼핑몰 개척 오픈바자, 더 많은 코인 받는다
+https://www.coindeskkorea.com/%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8-%EC%87%BC%ED%95%91%EB%AA%B0-%EA%B0%9C%EC%B2%99-%EC%98%A4%ED%94%88%EB%B0%94%EC%9E%90-%EB%8D%94-%EB%A7%8E%EC%9D%80-%EC%BD%94%EC%9D%B8-%EB%B0%9B%EB%8A%94%EB%8B%A4/?utm_inter=dable
 
 ***
 ## 프로토콜/아토믹스왑/중계토큰 방식의 분산화 거래시스템 : 아래 링크로 분리해 기재.
