@@ -73,6 +73,10 @@ https://www.coinfreemarket.com/productList.php?sType=S&cType=BTC
 - 국내 최초(?) P2P 코인 거래시스템 ‘에딧’ 출시
 http://www.thecoins.kr/news/articleView.html?idxno=268&utm_source=dable
 
+### 코인25
+- 한국 최초 P2P 거래소 ‘코인25’, 현물 담보 암호화폐 ‘디옵코인’과 업무협약
+http://www.thecoins.kr/news/articleView.html?idxno=334
+
 ***
 
 ### 코인탈 (Cointal) https://www.cointal.com/
