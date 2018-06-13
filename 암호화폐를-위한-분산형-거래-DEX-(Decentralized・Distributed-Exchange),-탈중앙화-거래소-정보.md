@@ -1,14 +1,14 @@
 [본 자료는 확정판이 아니며, 신규 정보와 오류가 확인되면 계속 추가/수정하고 있습니다]
 
 ## 암호화폐를 위한 탈중앙화 거래망 / P2P or C2C 직거래 시스템 / 분산형(분산화 혹은 탈중앙화) 거래소 / 아토믹 스왑 (Atomic Swap) / DEX (Decentralized or Distributed Exchange) / 암호화폐 대면거래 / 코인거래 중개
-- 중앙화 거래소의 여러 문제들을 극복하기 위한 노력의 일환
+- 분산형 거래 DEX는 중앙화 거래소의 여러 문제들을 극복하기 위한 노력의 일환, 결과 시스템
 - 중앙화 거래소와 분산화 거래소의 결합/공존, 혹은 중앙화 거래소의 퇴락
 - 블록체인에 반하는 가상화폐 거래소, 결국 사라질 것
 http://news.hankyung.com/article/201806127432g
 - 블록체인 기반 가상화폐 해킹, 핵심은 '거래소 보안'
 http://news.hankyung.com/article/201806112616g
-- 버블만큼 무서운 해킹, 암호화폐 거래소의 그늘
-http://www.edaily.co.kr/news/news_detail.asp?newsId=01279206619142008&mediaCodeNo=257
+- 비트코인의 선두자가 말하는 ‘암호화폐가 해결해야 할 세가지 핵심 과제’
+https://blockinpress.com/archives/4964
 - 기존의 집중식 / 중앙화 거래소 문제점들
 https://steemit.com/kr/@comsamo/3mf89r
 - 분산화 거래소의 시대가 올까? (슬라이드식 자료)
@@ -25,8 +25,9 @@ https://steemit.com/coinkorea/@piljae/dex-1
 https://www.the4thwave.co.kr/index.php/2018/02/16/clm0216/
 - 암호화폐 대면 거래 뜨나...중개 서비스 나와
 http://it.chosun.com/news/article.html?no=2846554
-- 비트코인의 선두자가 말하는 ‘암호화폐가 해결해야 할 세가지 핵심 과제’
-https://blockinpress.com/archives/4964
+- 버블만큼 무서운 해킹, 암호화폐 거래소의 그늘
+http://www.edaily.co.kr/news/news_detail.asp?newsId=01279206619142008&mediaCodeNo=257
+
 
 ## 링크 안내
 
