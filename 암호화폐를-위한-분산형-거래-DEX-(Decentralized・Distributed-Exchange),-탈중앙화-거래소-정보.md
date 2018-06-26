@@ -72,6 +72,8 @@ http://4uhomepage.com/blog/binfo.cfm?f_id=173
 - 키스톤랩, 해킹 위험으로부터 안전한 암호화폐 거래소 '케이덱스(KDEX)' 출범
 http://kr.cointime.com/blockchain/12122.html
 
+### 코인25 https://coin25.co/
+
 ### 코인네스트 C2C
 - 코인네스트, BTC 마켓 오픈...대규모 이벤트 실시 예정
 http://kr.cointime.com/blockchain/12102.html
