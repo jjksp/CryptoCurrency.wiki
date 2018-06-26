@@ -44,16 +44,6 @@ https://t.me/joinchat/EDppuAzCHcOsyWXSMJs3fA
 - 한국발 P2P 거래 플랫폼
 http://p2pcoing.com/
 
-### 코인네스트 C2C
-- 코인네스트, BTC 마켓 오픈...대규모 이벤트 실시 예정
-http://kr.cointime.com/blockchain/12102.html
-- 대표 구속된 코인네스트, 비트코인마켓 연기…’올스톱’
-https://www.coindeskkorea.com/%EB%8C%80%ED%91%9C-%EA%B5%AC%EC%86%8D%EB%90%9C-%EC%BD%94%EC%9D%B8%EB%84%A4%EC%8A%A4%ED%8A%B8-%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%EB%A7%88%EC%BC%93-%EC%97%B0%EA%B8%B0-%EC%98%AC%EC%8A%A4%ED%86%B1/
-
-### 케이덱스 KDEX http://www.kdex.io/
-- 키스톤랩, 해킹 위험으로부터 안전한 암호화폐 거래소 '케이덱스(KDEX)' 출범
-http://kr.cointime.com/blockchain/12122.html
-
 ### 굿비트 GoodBit  http://goodbit.co.kr/
 - 2018년 3월 오픈
 - 에스크로 형식처럼 중간에 양측의 거래를 관리하는 서비스.
@@ -77,6 +67,16 @@ https://www.coinfreemarket.com/productList.php?sType=S&cType=BTC
 ### 빗딜 https://bittdeal.com
 - 비트코인 이더리움 가상화폐 p2p 장외 거래소 - 빗딜
 http://4uhomepage.com/blog/binfo.cfm?f_id=173
+
+### 케이덱스 KDEX http://www.kdex.io/
+- 키스톤랩, 해킹 위험으로부터 안전한 암호화폐 거래소 '케이덱스(KDEX)' 출범
+http://kr.cointime.com/blockchain/12122.html
+
+### 코인네스트 C2C
+- 코인네스트, BTC 마켓 오픈...대규모 이벤트 실시 예정
+http://kr.cointime.com/blockchain/12102.html
+- 대표 구속된 코인네스트, 비트코인마켓 연기…’올스톱’
+https://www.coindeskkorea.com/%EB%8C%80%ED%91%9C-%EA%B5%AC%EC%86%8D%EB%90%9C-%EC%BD%94%EC%9D%B8%EB%84%A4%EC%8A%A4%ED%8A%B8-%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%EB%A7%88%EC%BC%93-%EC%97%B0%EA%B8%B0-%EC%98%AC%EC%8A%A4%ED%86%B1/
 
 ### 에딧
 - 에스크로 방식으로 암화 직거래 보조.
