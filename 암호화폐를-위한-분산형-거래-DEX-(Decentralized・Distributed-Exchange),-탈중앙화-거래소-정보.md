@@ -1,6 +1,6 @@
 [본 자료는 확정판이 아니며, 신규 정보와 오류가 확인되면 계속 추가/수정하고 있습니다]
 
-## 암호화폐를 위한 탈중앙화 거래망 / P2P or C2C 직거래 시스템 / 분산형(분산화 혹은 탈중앙화) 거래소 / 아토믹 스왑 (Atomic Swap) / DEX (Decentralized or Distributed Exchange) / 암호화폐 대면거래 / 코인거래 중개
+## 암호화폐를 위한 탈중앙화 거래망 / P2P or C2C 직거래 시스템 / 분산형(분산화 혹은 탈중앙화) 거래소 / 아토믹 스왑 (Atomic Swap) / DEX (Decentralized or Distributed Exchange) / 암호화폐 대면거래 / 코인거래 중개 / 장외 거래소
 - 분산형 거래 DEX는 중앙화 거래소의 여러 문제들을 극복하기 위한 노력의 일환, 결과 시스템
 - 중앙화 거래소와 분산화 거래소의 결합/공존, 혹은 중앙화 거래소의 퇴락
 - 블록체인에 반하는 가상화폐 거래소, 결국 사라질 것
@@ -73,6 +73,10 @@ http://www.decenter.kr/NewsView/1RYAZDUUWB
 http://www.seoulfn.com/news/articleView.html?idxno=301289
 - 지원 암호화폐 종류 등
 https://www.coinfreemarket.com/productList.php?sType=S&cType=BTC
+
+### 빗딜 https://bittdeal.com
+- 비트코인 이더리움 가상화폐 p2p 장외 거래소 - 빗딜
+http://4uhomepage.com/blog/binfo.cfm?f_id=173
 
 ### 에딧
 - 에스크로 방식으로 암화 직거래 보조.
