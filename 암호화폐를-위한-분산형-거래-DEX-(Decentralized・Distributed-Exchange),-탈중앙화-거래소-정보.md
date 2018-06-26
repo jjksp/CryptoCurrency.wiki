@@ -83,6 +83,14 @@ http://www.thecoins.kr/news/articleView.html?idxno=268&utm_source=dable
 - 한국 최초(?) P2P 거래소 ‘코인25’, 현물 담보 암호화폐 ‘디옵코인’과 업무협약
 http://www.thecoins.kr/news/articleView.html?idxno=334
 
+### 코인파크
+- 코인파크, 비박스로부터 투자유치… '탈중앙화' 거래 서비스 제공
+http://m.coinreaders.com/a.html?uid=1526&sc=&sc2=
+
+### 넷시빗
+- 국내 첫 하이브리드 거래소 '넥시빗', 12월말 오픈 예정 (2018)
+http://m.coinreaders.com/a.html?uid=1520&sc=&sc2=
+
 ***
 
 ### 코인탈 (Cointal) https://www.cointal.com/
