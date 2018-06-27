@@ -34,6 +34,7 @@ http://www.edaily.co.kr/news/news_detail.asp?newsId=01279206619142008&mediaCodeN
 ## 링크 안내
 
 ### 본 페이지의 숏링크 
+- 암호화폐를 위한 분산형 거래 DEX (Decentralized・Distributed Exchange), 탈중앙화 거래소 정보 모음
 https://bit.ly/2EFpdIA
 
 ### 본 페이지와 관련된 대화방 (텔레그램 설치가 필요)
