@@ -96,6 +96,8 @@ http://www.thecoins.kr/news/articleView.html?idxno=334
 ### 코인파크
 - 코인파크, 비박스로부터 투자유치… '탈중앙화' 거래 서비스 제공
 http://m.coinreaders.com/a.html?uid=1526&sc=&sc2=
+- 암호화폐 거래소 Bibox, 기존 거래소 단점 보완한 DEX 코인파크(CoinPark) 출시 예정 (2018)
+https://www.blockmedia.co.kr/index.php/market_price/exchange_view/?idx=2320
 
 ### 넷시빗
 - 국내 첫 하이브리드 거래소 '넥시빗', 12월말 오픈 예정 (2018)
