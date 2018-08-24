@@ -4,9 +4,9 @@
 
 ## 관련 약어 
 
-# DEX (Decentralized or Distributed Exchange, 분산형 거래)  
-# OTC (Over The Counter, 장외 거래)
-# P2P, C2C 
+### DEX (Decentralized or Distributed Exchange, 분산형 거래)  
+### OTC (Over The Counter, 장외 거래)
+### P2P, C2C 
 
 ## 암호화폐를 위한 탈중앙화 거래망 / 직거래 시스템 / 분산형(분산화 혹은 탈중앙화) 거래소 / 아토믹 스왑 (Atomic Swap) / 암호화폐 대면거래 / 코인거래 중개 / 장외 거래소
 - 분산형 거래 DEX는 중앙화 거래소의 여러 문제들을 극복하기 위한 노력의 일환, 결과 시스템
