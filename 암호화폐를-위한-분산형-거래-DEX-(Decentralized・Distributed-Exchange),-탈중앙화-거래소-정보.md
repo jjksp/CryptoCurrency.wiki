@@ -137,6 +137,9 @@ http://www.cryptocoin.kr/entry/%EB%A1%9C%EC%BB%AC%EB%B9%84%ED%8A%B8%EC%BD%94%EC%
 - 캐나다, 비트코인 OTC '활활'…다음은 인도?
 https://www.blockmedia.co.kr/news/article_view/?gCode=AB100&idx=1043&page=2
 
+### 쉐이프쉬프트 ShapeShift
+- 셰이프시프트 거래소, 무계정 서비스 중단…중앙화·프라이버시 약화 우려
+https://tokenpost.kr/article-4070
 
 ### 체인질리 Changelly
 - 봇거래에 의한 코인 환전소 https://changelly.com/
